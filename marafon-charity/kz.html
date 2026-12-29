@@ -1,0 +1,1033 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+    <script src="js/demo-api.js"></script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Loto Marafon Charity</title>
+     <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link rel="preload" href="fonts/font-642.woff" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="fonts/font-643.woff2" as="font" type="font/woff" crossorigin>
+
+    <link rel="preload" href="css/index-min-2.css" as="style">
+    <link rel="preload" href="img/main-visual.avif" as="image"
+        type="image/avif" media="(max-width: 720px)">
+    <link rel="preload" href="img/main-visual-desk.avif"
+        as="image" type="image/avif" media="(min-width: 720px)">
+    <link rel="preload" href="img/chrity-box.png" as="image"
+        type="image/png">
+    <link rel="preload" href="img/prize-icon.png" as="image"
+        type="image/png">
+    <link rel="preload" href="img/timer-icon.png" as="image"
+        type="image/png">
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@200..700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="css/index-min-2.css">
+    <link rel="stylesheet" href="css/media500-min.css"
+        media="screen and (min-width:500px)">
+    <link rel="stylesheet" href="css/media720-min.css"
+        media="screen and (min-width:720px)">
+
+    <style>
+        body { margin: 0; font-family: "Montserrat", Arial, sans-serif; }
+
+        .title-after {
+            display: none;
+        }
+
+        picture,
+        img {
+            user-select: none;
+        }
+
+        table {
+            display: table;
+            table-layout: fixed;
+            width: 100%;
+        }
+
+        table tr,
+        table tr:nth-child(even) {
+            background-color: transparent;
+        }
+
+        table tr *,
+        table td * {
+            font-size: inherit;
+        }
+
+        details summary::-webkit-details-marker,
+        details summary::marker {
+            display: none;
+            content: "";
+        }
+
+        .section-title {
+            align-content: center;
+        }
+
+        main ul li::before {
+            background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 12 12' fill='none'%3E%3Cpath d='M8.41 0 5.06 2.461.992.992l1.47 4.068L0 8.41l4.257.052L6.803 12l1.162-4.035L12 6.803 8.462 4.257 8.409 0Z' fill='%23983a43'/%3E%3C/svg%3E");
+        }
+
+        .signs-box {
+            margin-bottom: 2em;
+            padding: 1em 0 .5em;
+            background: var(--bg-gradient);
+            border-radius: var(--radius);
+            box-shadow: 0px 6px 6px 0px rgba(0, 0, 0, 0.3), 1px 1px 2px 0px #FFFFFF inset;
+        }
+
+        .signs-box__item {
+            padding: .5em 1.5em;
+            display: flex;
+            gap: 1em;
+            align-items: start;
+        }
+
+        .signs-box__item:not(:last-of-type) {
+            border-bottom: 1px solid rgba(255 255 255 / .6);
+        }
+
+        .signs-box__name {
+            margin-bottom: .5em !important;
+        }
+
+        .signs-box__lead {
+            font-size: .8em !important;
+        }
+
+        .out-of-header :where(p, span):not(h1 span, h2 span, h3 span, button span, .rating__item .place span) {
+            line-height: 1.2
+        }
+
+        .big_prize {
+            font-size: 21px !important;
+        }
+
+        .info-item-descr a {
+            text-decoration: underline;
+        }
+
+        @media(max-width: 720px) {
+
+            .rating-prev,
+            .rating-next {
+                display: none !important;
+            }
+        }
+
+
+        @media(min-width: 416px) {
+            .big_prize {
+                font-size: 24px !important;
+            }
+        }
+
+        @media(min-width: 720px) {
+            .big_prize {
+                font-size: 45px !important;
+            }
+
+            .winners-list {
+                align-items: center;
+            }
+        }
+
+        @media(min-width: 1024px) {
+            #rating {
+                scroll-margin-top: 80px;
+            }
+
+            .rating .download-link {
+                font-size: 18px;
+            }
+        }
+
+        footer.footer {
+            display: none;
+        }
+
+        .timer__body {
+            margin-bottom: 30px
+        }
+
+        .rating-controls {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 40px;
+            margin-bottom: 20px;
+        }
+
+        .rating-pagination {
+            position: static !important;
+        }
+
+        .rating-pagination .swiper-pagination-bullet {
+            background: #CB1728 !important;
+            opacity: 0.4;
+        }
+
+        .rating-pagination .swiper-pagination-bullet-active {
+            background: #CB1728 !important;
+            opacity: 1;
+        }
+
+        #rating-swiper {
+            position: relative;
+        }
+
+        .rating-prev,
+        .rating-next {
+            position: absolute !important;
+            top: 50% !important;
+            transform: translateY(-50%) !important;
+            z-index: 50 !important;
+        }
+
+        .rating-prev {
+            left: -60px !important;
+        }
+
+        .rating-next {
+            right: -60px !important;
+        }
+
+        .rating-prev::after,
+        .rating-next::after {
+            color: #CB1728 !important;
+            font-size: 48px !important;
+        }
+
+        .swiper-slide {
+            padding: 10px;
+        }
+
+        .winners-list {
+            margin: 30px 0;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .winners-list a {
+            margin-bottom: 10px;
+        }
+    </style>
+
+</head>
+<body>
+<section class="m-section hero kz">
+        <div class="hero__decor">
+            <picture>
+                <source srcset="img/main-visual-desk.avif"
+                    type="image/avif" media="(min-width: 720px)">
+                <source srcset="img/main-visual-desk.png"
+                    type="image/png" media="(min-width: 720px)">
+                <source srcset="img/main-visual.avif"
+                    type="image/avif">
+                <img src="img/main-visual.png"
+                    alt="Добрые руки сообща поддерживают горящее сердце" width="400" height="273">
+            </picture>
+            <div class="main-text fancy-text">
+                <h2 class="main-title">
+                    Марафон <span class="accent">Charity</span>
+                </h2>
+                <p><a href="#" title="больше о проекте и Сергее Цырульникове">Сергей Цырульниковпен бiрге</a></p>
+            </div>
+        </div>
+        <div class="info-wrapper">
+            <p class="info-item charity">
+                <span class="decor"></span>
+                <span class="info-title">Жиналған қаражат:</span>
+                <span class="info-value lm-value">
+                    <span class="js-charity-value">1 000 000</span> &#8376;
+                </span>
+            </p>
+            <p class="info-item prize">
+                <span class="decor"></span>
+                <span class="info-title">Жүлде&nbsp;қоры:</span>
+                <span class="info-value lm-value">
+                    <span class="js-prize-value">3 250 000</span> &#8376;
+                    <span class="js-prize-value">4 150 000 Б</span>
+                </span>
+            </p>
+
+            <p class="info-item deadline" data-finish="2026-11-30T23:59:59">
+                <span class="decor"></span>
+
+                <span class="info-title title-before">Аяқталғанға дейін:</span>
+
+                <span class="info-value ld value-before" data-timer-name="lm">
+                    <span class="timer__body timer__body_ld">00 д. 00 ч. 00 м.</span>
+                </span>
+
+                <span class="info-title title-after">Науқан&nbsp;аяқталды</span>
+
+                 
+            </p>
+        </div>
+
+        
+
+        <button type="button" class="m-button m-button--accent js-scroller-hero" data-target="rating">
+            Рейтингті қарау
+        </button>
+
+    </section>
+    <section class="m-section conditions">
+        <h2 class="section-title">
+            Шарттар
+        </h2>
+        <div class="info-list" role="list">
+            <div class="info-list-item" role="listitem">
+                <div class="info-item-decor">
+                    <img src="img/buy-icon.png" loading="lazy" alt=""
+                        aria-hidden="true" width="100">
+                </div>
+                <div class="info-item-text">
+                    <h3 class="info-item-title">
+                        <img src="img/buy-text.png" class="text-image"
+                            alt="Cатып алыңыз" width="243" height="29">
+                    </h3>
+                    <p class="info-item-descr">
+                        2-30 қараша аралығында <a href="#">TeleBingo</a>, <a
+                            href="#">LOTO 6/49</a>, <a href="#">5/36</a>, <a
+                            href="#">KENO</a>, <a href="#">KENO&nbsp;2</a>, <a
+                            href="#">777</a> және <a href="#">4/20</a> лотерея билеттерін онлайн немесе сауда нүктелерінен сатып
+                        алып, жұмсалған әрбір 100 теңге үшін ұпай жинаңыз. Ұпай неғұрлым көп болса, рейтингтегі орны
+                        соғұрлым жоғары болады. <br> <br> Егер де сауда нүктелерінен сатып алған болсаңыз,
+                        сатушы-кеңесшіге телефон нөміріңізді айтуды ұмытпаңыз.
+                    </p>
+                </div>
+            </div>
+            <div class="info-list-item" role="listitem">
+                <div class="info-item-decor">
+                    <img src="img/help.png" loading="lazy" alt=""
+                        aria-hidden="true" width="100">
+                </div>
+                <div class="info-item-text">
+                    <h3 class="info-item-title">
+                        <img src="img/help-text.png" class="text-image"
+                            alt="Көмектесіңіз" width="223" height="28">
+                    </h3>
+                    <p class="info-item-descr">
+                        Біз сатып алудан түскен қаражаттың бір бөлігін Сергей Цырульниковке «1000 Ауыл» жобасына
+                        береміз.
+                    </p>
+                </div>
+            </div>
+            <div class="info-list-item" role="listitem">
+                <div class="info-item-decor">
+                    <img src="img/get-icon.png" loading="lazy" width="100"
+                        alt="" aria-hidden="true">
+                </div>
+                <div class="info-item-text">
+                    <h3 class="info-item-title">
+                        <img src="img/get-text.png"
+                            class="text-image" alt="Баллдар алыңыз" width="267" height="29">
+                    </h3>
+                    <p class="info-item-descr">
+                        Сатып алғыныңыз үшін рейтинг балдарын алыңыз. Сатып алу сомасы неғұрлым көп болса, рейтингтегі
+                        позиция соғұрлым жоғары болады.
+                    </p>
+                </div>
+            </div>
+        </div>
+        <a href="#"
+            class="link text-sub download-link inline-link uppercase">
+            Өткізілу шарттары
+        </a>
+    </section>
+    <section class="m-section rating" id="rating">
+        <h2 class="section-title">
+            Рейтинг
+        </h2>
+
+        <div class="rating__list loading" id="rating-list">
+            <div class="rating-swiper-wrap">
+                <div class="swiper" id="rating-swiper">
+                    <div class="swiper-wrapper" id="rating-swiper-wrapper"></div>
+                </div>
+
+                <div class="swiper-button-prev rating-prev"></div>
+                <div class="swiper-button-next rating-next"></div>
+            </div>
+
+        </div>
+
+        <div class="rating-controls">
+            <div class="swiper-pagination rating-pagination"></div>
+        </div>
+
+        <a href="#"
+            class="link inline-link uppercase" style="text-align: center;">Толық тізімді жүктеу</a>
+        <p class="hero__asterisk text-sub">
+            Рейтинг күніне 3 рет жаңартылып отырады.<br>
+            Рейтингтегі 1&nbsp;балл = сатып алынған 100&nbsp;теңге үшін береді
+        </p>
+    </section>
+    <section class="m-section check">
+        <h2 class="section-title">
+            Анықтау
+        </h2>
+        <div class="form-wrapper">
+            <h3 class="check__title">
+                Рейтингтегі орынды қалай білуге болады?
+            </h3>
+            <p class="check__instructions">
+                Телефон нөміріңізді енгізіңіз&nbsp;де, өз Player&nbsp;ID-іңізді, рейтингтегі позицияңыз бен жинаған
+                баллыңызды көріңіз.
+            </p>
+            <form action="#" class="check__form" id="check-form">
+                <div class="input-wrapper">
+                    <input type="text" inputmode="numeric" name="phone" id="phone" maxlength="13"
+                        placeholder="+7 7777777777" autocomplete="false">
+                </div>
+                <button type="submit" class="m-button" id="check-submit">
+                    Анықтау
+                </button>
+                <div class="cover"></div>
+            </form>
+            <div class="result" id="result"></div>
+        </div>
+    </section>
+    <section class="m-section prizes">
+        <h2 class="section-title">
+            Жүлделер
+        </h2>
+        <p class="lead uppercase top">
+            Жүлде қоры топ 10 қатысушы арасында бөлінеді
+        </p>
+        <div class="prizes-table-wrapper">
+            <table class="prizes__table">
+                <tr class="table__row">
+                    <td class="place">1 орын</td>
+                    <td class="prize">
+                        <span class="fancy-text js-prize">
+                            1 500 000
+                        </span>
+                        &#8376;
+                    </td>
+                </tr>
+                <tr class="table__row">
+                    <td class="place">2 орын</td>
+                    <td class="prize">
+                        <span class="fancy-text js-prize">
+                            1 000 000
+                        </span>
+                        &#8376;
+                    </td>
+                </tr>
+                <tr class="table__row">
+                    <td class="place">3 орын</td>
+                    <td class="prize">
+                        <span class="fancy-text js-prize">
+                            750 000
+                        </span>
+                        &#8376;
+                    </td>
+                </tr>
+                <tr class="table__row">
+                    <td class="place">4 орын</td>
+                    <td class="prize">
+                        <span class="fancy-text js-prize">
+                            500 000
+                        </span>
+                        Б
+                    </td>
+                </tr>
+                <tr class="table__row">
+                    <td class="place">5 орын</td>
+                    <td class="prize">
+                        <span class="fancy-text js-prize">
+                            300 000
+                        </span>
+                        Б
+                    </td>
+                </tr>
+                <tr class="table__row">
+                    <td class="place">6-7 орын</td>
+                    <td class="prize">
+                        <span class="fancy-text js-prize">
+                            200 000
+                        </span>
+                        Б
+                    </td>
+                </tr>
+                <tr class="table__row">
+                    <td class="place">8-10 орын</td>
+                    <td class="prize">
+                        <span class="fancy-text js-prize">
+                            150 000
+                        </span>
+                        Б
+                    </td>
+                </tr>
+                <tr class="table__row">
+                    <td class="place">11-15 орын</td>
+                    <td class="prize">
+                        <span class="fancy-text js-prize">
+                            100 000
+                        </span>
+                        Б
+                    </td>
+                </tr>
+                <tr class="table__row">
+                    <td class="place">16-20 орын</td>
+                    <td class="prize">
+                        <span class="fancy-text js-prize">
+                            75 000
+                        </span>
+                        Б
+                    </td>
+                </tr>
+                <tr class="table__row">
+                    <td class="place">21-25 орын</td>
+                    <td class="prize">
+                        <span class="fancy-text js-prize">
+                            50 000
+                        </span>
+                        Б
+                    </td>
+                </tr>
+                <tr class="table__row">
+                    <td class="place">26-50 орын</td>
+                    <td class="prize big_prize">
+                        <span class="fancy-text js-prize">
+                            2
+                        </span>
+                        Гауһар Лотобокс
+                    </td>
+                </tr>
+                <tr class="table__row">
+                    <td class="place">25 жүлде</td>
+                    <td class="prize big_prize">
+                        <span class="fancy-text js-prize">
+                            50 000
+                        </span>
+                        Б (үтыс ойын <br>КСГ арқылы)
+                    </td>
+                </tr>
+            </table>
+        </div>
+        <button type="button" class="m-button m-button--accent m-button--big js-scroller-prizes" data-target="rating">
+            Рейтингті қарау
+        </button>
+    </section>
+    <section class="m-section sport">
+        <h2 class="section-title">
+            Charity марафоны
+        </h2>
+        <div class="main-logo">
+            <div class="main-text fancy-text">
+                <h2 class="main-title">
+                    Марафон <span class="accent">Charity</span>
+                </h2>
+                <p><a href="#" title="больше о проекте и Сергее Цырульникове">
+                        Сергей Цырульниковпен бiрге
+                </a></p>
+            </div>
+        </div>
+        <p class="text">
+            Марафон Charity — Сәтті Жұлдыз мен Сергей Цырульниковтың «1000 ауыл» жобасына қаражат жинауға арналған
+            бірлескен науқан.
+        </p>
+        <p class="text">
+            Осы жоба аясында қазірдің өзінде 30 мыңнан астам ауыл баласы спорттық құрал-жабдықтар алып, 140-қа жуық
+            мектеп қажетті спорттық құрал-жабдықтармен қамтамасыз етілді.
+        </p>
+        <p class="text"><strong>
+                Біз бірге спортты барлығына қолжетімді етуге көмектесеміз!
+            </strong></p>
+    </section>
+    <section class="m-section faq">
+        <h2 class="section-title">
+            FAQ
+        </h2>
+
+        <div class="accordeon">
+            <div class="accordeon__item">
+                <details class="accordeon__details">
+                    <summary class="accordeon__summary m-button--secondary m-button--big">
+                        <span>
+                            Лотерея билеті қайда сатылады?
+                        </span>
+                    </summary>
+                </details>
+                <div class="accordeon__content">
+                    <div class="accordeon__content-body">
+                        <p>
+                            <a href="#">sz.kz</a> сайтынан және картада
+                            көрсетілген сауда нүктелерінен сатып алуға болады.
+                        </p>
+                        <div class="signs-box">
+                            <div class="signs-box__item">
+                                <img src="img/sales-points1.svg" alt="" />
+                                <div class="sign">
+                                    <p class="signs-box__name">Сауда нүктелерінің тобы</p>
+                                </div>
+                            </div>
+                            <div class="signs-box__item">
+                                <img src="img/sales-points2.svg" alt="" />
+                                <div class="sign">
+                                    <p class="signs-box__name">Флагмандық нүкте</p>
+                                    <p class="signs-box__lead">
+                                        Лотерея сату және 100&nbsp;000&nbsp;теңгеге дейінгі ұтыстарды төлеу нүктесі.
+                                    </p>
+                                </div>
+                            </div>
+                            <div class="signs-box__item">
+                                <img src="img/sales-points3.svg" alt="" />
+                                <div class="sign">
+                                    <p class="signs-box__name">Лотерея сату нүктесі</p>
+                                    <p class="signs-box__lead">
+                                        Лотереяларды сату және 25&nbsp;950&nbsp;теңгеге дейінгі ұтыстарды төлеу нүктесі.
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <figure style="width: 100%; max-width: 350px; margin: 0 auto 1.5em; display: grid; gap: .5em">
+                            <div id="map" class="map"
+                                style="aspect-ratio: 2 / 3; border-radius: var(--radius); overflow: hidden;"></div>
+                            <figcaption class="text-sub" style="font-size: .8em;">
+                                Картада қателер болуы мүмкін. Мекенжайды нақтылау үшін <a class="link inline-link"
+                                    href="tel:+70000000000">0&nbsp;000&nbsp;000&nbsp;00&nbsp;00</a> нөміріне хабарласыңыз.
+                            </figcaption>
+                        </figure>
+
+                        <h3>
+                            Назар аударыңыз!
+                        </h3>
+                        <p>
+                            25&nbsp;950&nbsp;теңгеге дейінгі ұтыстар сауда нүктесінде міндетті түрде төленеді. Барлық
+                            сұрақтар бойынша <a href="tel:+70000000000"
+                                class="inline-link tb-link">0&nbsp;000&nbsp;000&nbsp;00&nbsp;00.</a> нөміріне, байланыс
+                            орталығына,
+                            хабарласыңыз.
+                        </p>
+                    </div>
+                </div>
+            </div>
+            <div class="accordeon__item">
+                <details class="accordeon__details">
+                    <summary class="accordeon__summary m-button--secondary m-button--big">
+                        <span>
+                            Науқан туралы
+                        </span>
+                    </summary>
+                </details>
+                <div class="accordeon__content">
+                    <div class="accordeon__content-body">
+                        <h3>
+                            «Марафон Charity» науқанын ұйымдастырушы
+                        </h3>
+                        <p>
+                            Науқан ұйымдастырушысы: «Сәтті Жұлдыз» АҚ. Мекенжайы: Алматы қ., Медеу ауданы, Жібек Жолы
+                            даңғылы, 50-үй, 2-корпус.
+                        </p>
+                        <h3>
+                            Науқанға кім қатыса алады?
+                        </h3>
+                        <p>
+                            Лотерея билеттерін сатудың кез келген нүктесінде Player ID (науқанға қатысушының бірегей
+                            идентификаторы) базасында тіркелген, кәмелетке толған жеке тұлғалар және лотерея <a
+                                href="#">sz.kz</a> лотерея платформасында
+                            тіркелген пайдаланушылар.
+                        </p>
+                        <h3>
+                            Науқанды өткізу мерзімі?
+                        </h3>
+                        <p>
+                            "Марафон Charity" 02.11.2026 жылы 00:00:01-ден бастап 30.11.2026 жылдың 23:59:59 дейін
+                            аралықта
+                            өтеді.
+                        </p>
+                        <h3>
+                            Науқанға қалай қатысамын?
+                        </h3>
+                        <p>
+                            <a href="#"
+                                class="link inline-link">Науқан шартымен танысыңыз.</a><br>
+                            Лотерея билеттерін кез-келген сауда нүктесінде Player ID дерекқорына (науқанға қатысушының
+                            бірегей идентификаторы) тіркеліңіз немесе sz.kz сайтында (онлайн қатысушылар үшін)
+                            тіркеліңіз.
+
+                            Науқанға қатысатын «Сәтті Жұлдыз» АҚ қағаз лотерея билеттерін сатып алмас бұрын
+                            сатушы-консультантқа Player ID базасында тіркелген ұялы телефон нөміріңізді хабарлаңыз.
+
+                            2026 жыл 2 қараша (00:00:01) - 30 қараша (23:59:59) аралығында TeleBingo, LOTO 6/49, 5/36,
+                            KENO, KENO2, 777 және 4/20 лотерея билеттерін сатып алыңыз және арнайы беттегі рейтингті
+                            қадағалаңыз. https://sz.kz/mc-4
+                        </p>
+                    </div>
+                </div>
+            </div>
+            <div class="accordeon__item">
+                <details class="accordeon__details">
+                    <summary class="accordeon__summary m-button--secondary m-button--big">
+                        <span>
+                            Науқаны қатысушылары үшін
+                        </span>
+                    </summary>
+                </details>
+                <div class="accordeon__content">
+                    <div class="accordeon__content-body">
+                        <h3>
+                            Рейтинг ұпайлары дегеніміз не?
+                        </h3>
+                        <p>
+                            Рейтинг ұпайлары - науқан өткізілу кезеңінде TeleBingo, LOTO 6/49, 5/36, KENO, KENO2, 777 және 4/20 лотереяларын сатып алғаны үшін сыйақы
+                        </p>
+                        <h3>
+                            Рейтинг дегеніміз не?
+                        </h3>
+                        <p>
+                            «Рейтинг» — нақты уақыт режимінде күніне 3 рет өзгеретін науқанға қатысушының сандық
+                            көрсеткіші.
+                        </p>
+                        <h3>
+                            Рейтинг қалай саналады?
+                        </h3>
+                        <p>
+                            Рейтингтегі 1 балл = 100 теңге.
+                        </p>
+                    </div>
+                </div>
+            </div>
+            <div class="accordeon__item">
+                <details class="accordeon__details">
+                    <summary class="accordeon__summary m-button--secondary m-button--big">
+                        <span>
+                            Науқанының жүлде қоры
+                        </span>
+                    </summary>
+                </details>
+                <div class="accordeon__content">
+                    <div class="accordeon__content-body">
+                       <p>
+                            1 орын – 1&nbsp;500&nbsp;000&nbsp;теңге;</p>
+
+                        <p> 2 орын – 1&nbsp;000&nbsp;000&nbsp;теңге;</p>
+
+                        <p> 3 орын – 750&nbsp;000&nbsp;теңге;</p>
+
+                        <p> 4 орын – 500&nbsp;000&nbsp;Бонус;</p>
+
+                        <p> 5 орын – 300&nbsp;000&nbsp;Бонус;</p>
+
+                        <p> 6 - 7 орын – 200&nbsp;000&nbsp;Бонус;</p>
+
+                        <p> 8 - 10 орын – 150&nbsp;000&nbsp;Бонус;</p>
+
+                        <p> 11 - 15 орын – 100&nbsp;000&nbsp;Бонус;</p>
+
+                        <p> 16 - 20 орын – 75&nbsp;000&nbsp;Бонус;</p>
+
+                        <p> 21 - 25 орын – 50&nbsp;000&nbsp;Бонус;</p>
+
+                        <p> 26 - 50 орын – 2&nbsp;Гауһар&nbsp;Лотобокс;</p>
+
+                        <p> 50&nbsp;000&nbsp;Бонустан - 25&nbsp;жүлде (ұтыс ойын 50 немесе одан да көп балл жинағандар арасында
+                            кездейсоқ сандар генераторы арқылы)
+                        </p>
+                        <p>Қайырымдылыққа жиналған қаражат: науқан өткізілу кезеңінде науқанға қатысатын лотереяларды
+                            сатып алу сомасының 0,5%.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="accordeon__item">
+                <details class="accordeon__details">
+                    <summary class="accordeon__summary m-button--secondary m-button--big">
+                        <span>
+                            Науқанының жеңімпаздары
+                        </span>
+                    </summary>
+                </details>
+                <div class="accordeon__content">
+                    <div class="accordeon__content-body">
+                        <h3>
+                            Науқан жеңімпаздары қалай анықталады?
+                        </h3>
+                        <p>
+                            1-ші орыннан 50-ші орынға дейінгі гауқан жеңімпаздары науқан кезеңінде жиналған ұпайлар
+                            санына негізделген жалпы рейтинг негізінде анықталады.
+                        </p>
+                        <p>
+                            Қосымша 50 000 Бонус алатын 25 жеңімпаз кездейсоқ сандар генераторының көмегімен, науқан
+                            аяқталғаннан кейін, Satty Zhuldyz <a href="#" style="text-decoration: underline;">«YouTube арнасында»</a> тікелей эфир
+                            кезінде анықталады.
+                        </p>
+                        <h3>
+                            Жеңімпаз қатысушылардың тізімін қайдан және қашан көруге болады?
+                        </h3>
+                        <p>
+                            Науқан нәтижелері 2026 жыл 10 желтоқсан күні https://sz.kz/mc-4 парақшасында жеңімпаздың
+                            жартылай жасырын телефон нөмірі көрсетілген жеңімпаздар тізімі түрінде орналастырылады
+                            (мысалы:
+                            7 700 0* *000), ұпайлардың соңғы есептелу күні мен уақытын көрсететін
+                            рейтингтік позициясы.
+                        </p>
+                        <p>
+                            Рейтинг балдарын және рейтингтегі қорытынды позицияны есептеу бойынша науқанға
+                            қатысушылардан
+                            шағымдар мен ескертулер науқан қатысушысының байланыс орталығына
+                            0&nbsp;000&nbsp;000&nbsp;00&nbsp;00 телефоны арқылы
+                            2026 жыл 9&nbsp;желтоқсан кешіктірмей науқанның ресми қорытындылары
+                            жарияланғанға дейін қабылданады.
+                        </p>
+                        <p> 2026 жыл 10 желтоқсанға сағат 16:00-де Satty Zhuldyz <a
+                                href="#"
+                                style="text-decoration: underline;">«YouTube арнасында»</a> 50 немесе одан да көп ұпай
+                            жинаған барлық қатысушылар арасында 50 000 бонустан тұратын 25 жүлденің ұтыс ойыны өтеді.
+                            Ұтыс ойыны кездейсоқ сандар генераторы арқылы жүзеге асырылады. </p>
+                    </div>
+                </div>
+            </div>
+            <div class="accordeon__item">
+                <details class="accordeon__details">
+                    <summary class="accordeon__summary m-button--secondary m-button--big">
+                        <span>
+                            Жеңімпаздарын марапаттау туралы
+                        </span>
+                    </summary>
+                </details>
+                <div class="accordeon__content">
+                    <div class="accordeon__content-body">
+                        <h3>
+                            Ақшалай ұтысты қалай алуға болады?
+                        </h3>
+                        <p>
+                            Жеңімпаздар өз жүлделерін 2026 жыл 10 қаңтарда дейінгі мерзімде ұйымдастырушының кеңсесінде
+                            рәсімдеп, ала алады. Көрсетілген күннен кейін ұтыс талап етілмеген болып саналады және
+                            жеңімпазға берілмейді.
+                        </p>
+                        <p>
+                            Ұтысты рәсімдеу үшін жеңімпаз мына құжаттарды ұсынуы керек:
+                        </p>
+                        <ul>
+                            <li>
+                                Жеке куәлік.
+                            </li>
+                            <li>
+                                Жеңімпаз Player ID тіркеу кезінде көрсетілген ұялы нөміріне келген растау SMS коды.
+                            </li>
+                            <li>
+                                Банк шотының барын растау арқылы – IBAN.
+                            </li>
+                        </ul>
+                        <p>
+                            Қатысушыл-жеңімпаздарға Бонустар мен Лотобокстар науқан Ұйымдастырушысы нәтижелер
+                            жарияланған күннен бастап 10 жұмыс күні ішінде жеке әмияндарына есептеледі. Науқан
+                            нәтижелері бойынша бір рет қана. 1 Бонус = 1 теңге.
+                            Бонустарды әмияннан шығару мүмкін емес.
+                        </p>
+                        <p>Бонустардың қолданылу мерзімі-есептелген сәттен бастап 30 күнтізбелік күн.</p>
+                        <p>
+                            Жинақталған бонус сомасын тек <a href="#">www.sz.kz</a> ресми интернет-ресурсында көрсетілген TeleBingo, 6/49,
+                            5/36, 4/20, KENO, KENO2, Space Coin тізіміне сәйкес электрондық лотерея
+                            билеттерін сатып алу үшін пайдалануға болады.
+                        </p>
+                        <p>
+                            Әр Лотобокста бонустардың кездейсоқ саны бар.Пайдаланушы бонустардың нақты санын Лотобоксты
+                            ашу (белсендіру) кезінде біле алады. Гауһар Лотобокста 1500-ден 6000-ға дейін Бонус бар.
+                        </p>
+                        <h3>
+                            Алынған ақшалай сыйлық үшін салық төлеу керек пе?
+                        </h3>
+                        <p>
+                            ҚР Салық заңнамасына сәйкес АЕК мөлшерінің 6 еселенген мөлшерінен асатын ұтыстарға төлем
+                            көзінен
+                            жеке табыс салығы салынады. Табыс салығын төлеу ұтысты алған кезде ҚР қолданыстағы Салық
+                            кодексіне сәйкес лотереяға қатысушының ұтыс сомасынан салық сомасын
+                            ұстап қалу түрінде жүргізіледі.
+                        </p>
+                        <p>
+                            Жеңімпаз ақшалай ұтысты ЖТС мөлшерінде ұсталынғаннан кейін алады:
+                        </p>
+                        <ul>
+                            <li>
+                                Қазақстан Республикасы резиндеті үшін 10%.
+                            </li>
+                            <li>
+                                Қазақстан Республикасы резиденті емес тұлға үшін 20 %.
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <template id="rating-item">
+        <div class="rating__item" role="listitem">
+            <div class="place fancy-text js-place">
+            </div>
+            <div class="id rating__section">
+                <span class="title">player id</span>
+                <span class="value js-id"></span>
+            </div>
+            <div class="phone rating__section">
+                <span class="title">телефон нөмірі</span>
+                <span class="value js-phone"></span>
+            </div>
+            <div class="score rating__section">
+                <span class="title">ұпай</span>
+                <span class="value js-score"></span>
+            </div>
+        </div>
+    </template>
+    <template id="positive-output">
+        <output class="form-output" id="form-output" for="check-form" role="list">
+            <span class="output-item" role="listitem">Сіздің Player id - <span class="js-id"></span></span>
+            <span class="output-item" role="listitem">Рейтингтегі позициясы: - <span class="js-place"></span></span>
+            <span class="output-item" role="listitem">Ұпай саны: - <span class="js-amount"></span></span>
+        </output>
+    </template>
+    <template id="negative-output">
+        <output class="form-output error-message" for="check-form" role="list">
+        </output>
+    </template>
+    <template id="hearts">
+        <div class="hearts-wrapper">
+            <span class="heart heart-1"></span>
+            <span class="heart heart-2"></span>
+            <span class="heart heart-3"></span>
+        </div>
+    </template>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css">
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+
+   <script src="js/main4.js"></script>
+
+    <script>
+        document.addEventListener("DOMContentLoaded", () => {
+            const deadlineBlock = document.querySelector(".info-item.deadline");
+            if (!deadlineBlock) return;
+
+            const finishStr = deadlineBlock.dataset.finish;
+            if (!finishStr) return;
+
+            const finishDate = new Date(finishStr);
+
+            const titleBefore = deadlineBlock.querySelector(".title-before");
+            const valueBefore = deadlineBlock.querySelector(".value-before");
+            const titleAfter = deadlineBlock.querySelector(".title-after");
+
+            function updateVisibility() {
+                const now = new Date();
+                const isFinished = now >= finishDate;
+
+                if (isFinished) {
+                    titleBefore && (titleBefore.style.display = "none");
+                    valueBefore && (valueBefore.style.display = "none");
+                    titleAfter && (titleAfter.style.display = "inline");
+                } else {
+                    titleBefore && (titleBefore.style.display = "inline");
+                    valueBefore && (valueBefore.style.display = "inline-block");
+                    titleAfter && (titleAfter.style.display = "none");
+                }
+            }
+
+            updateVisibility();
+            setInterval(updateVisibility, 30000);
+        });
+    </script>
+
+    <script acync src="https://api-maps.yandex.ru/2.1/?lang=ru-RU"
+        type="text/javascript"></script>
+
+    <script async>
+        document.addEventListener("DOMContentLoaded", function () {
+            ymaps.ready(init);
+
+            function init() {
+                const geolocation = ymaps.geolocation;
+
+                const myMap = new ymaps.Map(
+                    "map",
+                    {
+                        center: [48.200217, 66.716842],
+                        zoom: 5,
+                    },
+                    {
+                        searchControlProvider: "yandex#search",
+                    }
+                );
+
+                const objectManager = new ymaps.ObjectManager({
+                    clusterize: true,
+                    gridSize: 32,
+                });
+
+                objectManager.objects.options.set({
+                    iconLayout: "default#image",
+                    iconImageHref: "img/star6.png",
+                    iconImageSize: [46, 54],
+                    iconImageOffset: [-14, -54],
+                });
+
+                objectManager.objects.options.set("preset", "islands#redDotIcon");
+                objectManager.clusters.options.set("preset", "islands#yellowClusterIcons");
+
+                objectManager.objects.events.add("add", function (e) {
+                    const obj = e.get("child");
+                    if (obj.properties.color === "red") {
+                        obj.options = obj.options || {};
+                        obj.options.preset = "islands#lightblueDotIcon";
+                    }
+                    if (obj.properties.color === "green") {
+                        obj.options = obj.options || {};
+                        obj.options.preset = "islands#darkblueDotIcon";
+                    }
+                    if (obj.properties.color === "blue") {
+                        obj.options = obj.options || {};
+                        obj.options.preset = "default#image";
+                    }
+                });
+
+                myMap.geoObjects.add(objectManager);
+
+                geolocation
+                    .get({
+                        provider: "yandex",
+                        mapStateAutoApply: true,
+                    })
+                    .then(function (result) {
+                        result.geoObjects.options.set("preset", "islands#redCircleIcon");
+                        result.geoObjects.get(0).properties.set({
+                            balloonContentBody: "Мое местоположение по ip",
+                        });
+                        myMap.geoObjects.add(result.geoObjects);
+                    });
+
+                geolocation
+                    .get({
+                        provider: "browser",
+                        mapStateAutoApply: true,
+                    })
+                    .then(function (result) {
+                        result.geoObjects.options.set("preset", "islands#blueCircleIcon");
+                        result.geoObjects.get(0).properties.set({
+                            balloonContentBody: "Мое местоположение через браузер",
+                        });
+                        myMap.geoObjects.add(result.geoObjects);
+                    });
+
+                fetch("demo-api/points")
+                    .then((response) => response.json())
+                    .then((data) => {
+                        objectManager.add(data);
+                    })
+                    .catch((error) => {
+                        console.error("Error fetching data:", error);
+                    });
+            }
+        });
+
+    </script>
+
+</body>
+</html>

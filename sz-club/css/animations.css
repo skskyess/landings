@@ -1,0 +1,85 @@
+/* =====================================================================
+   Анимации — стандарт студии. Подключается во все лендинги.
+   Управление через data-атрибуты в HTML, логика — в js/animations.js.
+   Финальное состояние каждой анимации = макет из Figma (pixel perfect не ломается).
+   Лендинг живёт в админке: переменные — на .lp-page, все селекторы начинаются с :where(.lp-page)
+   (скоуп без добавки специфичности — стили сайта легко переопределяют библиотеку).
+   Классы библиотеки — с префиксом lp-: lp-faq, lp-img-hover, lp-parallax-box, lp-anim-ready.
+   ===================================================================== */
+
+.lp-page {
+  --anim-duration: 700ms;
+  --anim-ease: cubic-bezier(.22, .61, .36, 1);     /* мягкий ease-out */
+  --anim-distance: 40px;                           /* насколько сдвинут элемент до появления */
+  --faq-duration: 350ms;
+  --faq-ease: cubic-bezier(.4, 0, .2, 1);
+  --hover-zoom: 1.06;
+}
+
+/* ---------- Появление при скролле: data-anim="..." ----------
+   Элементы прячутся ТОЛЬКО когда JS работает (.lp-page.lp-anim-ready) — без JS контент виден. */
+:where(.lp-page).lp-anim-ready [data-anim] {
+  transition:
+    opacity var(--anim-duration) var(--anim-ease),
+    transform var(--anim-duration) var(--anim-ease),
+    clip-path var(--anim-duration) var(--anim-ease),
+    filter var(--anim-duration) var(--anim-ease);
+  transition-delay: var(--anim-delay, 0ms);
+  will-change: opacity, transform;
+}
+:where(.lp-page).lp-anim-ready [data-anim]:not(.is-in) { opacity: 0; }
+:where(.lp-page).lp-anim-ready [data-anim="fade-up"]:not(.is-in)     { transform: translateY(var(--anim-distance)); }
+:where(.lp-page).lp-anim-ready [data-anim="fade-down"]:not(.is-in)   { transform: translateY(calc(var(--anim-distance) * -1)); }
+:where(.lp-page).lp-anim-ready [data-anim="slide-left"]:not(.is-in)  { transform: translateX(calc(var(--anim-distance) * 1.5)); }
+:where(.lp-page).lp-anim-ready [data-anim="slide-right"]:not(.is-in) { transform: translateX(calc(var(--anim-distance) * -1.5)); }
+:where(.lp-page).lp-anim-ready [data-anim="zoom-in"]:not(.is-in)     { transform: scale(.88); }
+:where(.lp-page).lp-anim-ready [data-anim="zoom-out"]:not(.is-in)    { transform: scale(1.12); }
+:where(.lp-page).lp-anim-ready [data-anim="blur-in"]:not(.is-in)     { filter: blur(12px); transform: scale(1.03); }
+:where(.lp-page).lp-anim-ready [data-anim="tilt-in"]:not(.is-in)     { transform: perspective(900px) rotateX(14deg) translateY(var(--anim-distance)); }
+/* шторка: картинка открывается снизу вверх / слева направо.
+   Обрезается содержимое, а не сам элемент — иначе IntersectionObserver его «не видит». */
+:where(.lp-page).lp-anim-ready [data-anim^="reveal"]:not(.is-in) { opacity: 1; }
+:where(.lp-page).lp-anim-ready [data-anim^="reveal"] > * {
+  clip-path: inset(0 0 0 0);
+  transition: clip-path var(--anim-duration) var(--anim-ease);
+  transition-delay: var(--anim-delay, 0ms);
+}
+:where(.lp-page).lp-anim-ready [data-anim="reveal-up"]:not(.is-in) > *   { clip-path: inset(100% 0 0 0); }
+:where(.lp-page).lp-anim-ready [data-anim="reveal-left"]:not(.is-in) > * { clip-path: inset(0 100% 0 0); }
+/* картинка внутри шторки ещё и чуть «отъезжает» — эффект глубины */
+:where(.lp-page).lp-anim-ready [data-anim^="reveal"] img { transition: transform calc(var(--anim-duration) * 1.4) var(--anim-ease), clip-path var(--anim-duration) var(--anim-ease); transition-delay: var(--anim-delay, 0ms); }
+:where(.lp-page).lp-anim-ready [data-anim^="reveal"]:not(.is-in) img { transform: scale(1.2); }
+
+/* ---------- Hover-эффекты картинок ---------- */
+:where(.lp-page) .lp-img-hover { overflow: hidden; display: block; border-radius: inherit; }
+:where(.lp-page) .lp-img-hover img { transition: transform .6s var(--anim-ease); }
+:where(.lp-page) .lp-img-hover:hover img, :where(.lp-page) .lp-img-hover:focus-visible img { transform: scale(var(--hover-zoom)); }
+
+/* ---------- Параллакс: data-parallax="0.15" — сдвиг делает JS через transform ---------- */
+:where(.lp-page) [data-parallax] { will-change: transform; }
+:where(.lp-page) .lp-parallax-box { overflow: hidden; }          /* обёртка, чтобы края картинки не вылезали */
+:where(.lp-page) .lp-parallax-box > [data-parallax] { scale: 1.15; }
+
+/* ---------- FAQ / аккордеон: data-accordion ---------- */
+:where(.lp-page) .lp-faq__btn {
+  display: flex; align-items: center; justify-content: space-between; gap: 16px;
+  width: 100%; text-align: left; cursor: pointer;
+}
+:where(.lp-page) .lp-faq__icon { position: relative; flex: none; width: 24px; height: 24px; transition: transform var(--faq-duration) var(--faq-ease); }
+:where(.lp-page) .lp-faq__icon::before, :where(.lp-page) .lp-faq__icon::after {
+  content: ""; position: absolute; left: 50%; top: 50%; width: 14px; height: 2px; margin: -1px 0 0 -7px;
+  background: currentColor; border-radius: 2px; transition: transform var(--faq-duration) var(--faq-ease);
+}
+:where(.lp-page) .lp-faq__icon::after { transform: rotate(90deg); }
+:where(.lp-page) .lp-faq__btn[aria-expanded="true"] .lp-faq__icon { transform: rotate(180deg); }
+:where(.lp-page) .lp-faq__btn[aria-expanded="true"] .lp-faq__icon::after { transform: rotate(0deg); }   /* плюс → минус */
+:where(.lp-page) .lp-faq__a { overflow: hidden; }
+:where(.lp-page) .lp-faq__a-inner { transition: transform var(--faq-duration) var(--faq-ease); }
+:where(.lp-page) .lp-faq__a:not(.is-open) .lp-faq__a-inner { transform: translateY(-8px); }
+
+/* ---------- Доступность: «уменьшить движение» — всё сразу в финальном состоянии ---------- */
+@media (prefers-reduced-motion: reduce) {
+  :where(.lp-page).lp-anim-ready [data-anim], :where(.lp-page).lp-anim-ready [data-anim] > *, :where(.lp-page).lp-anim-ready [data-anim] img { opacity: 1 !important; transform: none !important; clip-path: none !important; filter: none !important; transition: none !important; }
+  :where(.lp-page) [data-parallax] { transform: none !important; scale: none !important; }
+  :where(.lp-page) .lp-img-hover img, :where(.lp-page) .lp-faq__icon, :where(.lp-page) .lp-faq__icon::before, :where(.lp-page) .lp-faq__icon::after, :where(.lp-page) .lp-faq__a-inner { transition: none !important; }
+}

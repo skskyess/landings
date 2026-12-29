@@ -1,0 +1,728 @@
+<!DOCTYPE html>
+<html lang="kk">
+
+<head>
+    <script src="js/demo-api.js"></script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Loto Drive</title>
+    <link rel="stylesheet" href="css/style2.css">
+    <style>
+        footer.footer {
+            display: none;
+        }
+
+        @media (max-width: 430px) {
+            .check-card h3 {
+                font-size: 19px;
+            }
+        }
+    </style>
+
+</head>
+
+<body>
+    <section class="top-wrap" data-ld-lang="kk">
+        <section class="hero">
+            <div class="hero__art" aria-hidden="true">
+                <div class="hero__layer hero__layer--back"></div>
+                <div class="hero__layer hero__layer--car"></div>
+                <div class="hero__layer hero__layer--front"></div>
+            </div>
+
+            <div class="hero__stage">
+                <div class="hero__logo-wrap" role="img" aria-label="Loto Drive">
+                    <picture class="hero__logo-part hero__logo-part--loto">
+                        <source media="(min-width: 1024px)" srcset="img/d-loto.webp" width="640" height="410">
+                        <img src="img/m-loto.webp" alt="" width="280" height="164">
+                    </picture>
+                    <picture class="hero__logo-part hero__logo-part--drive">
+                        <source media="(min-width: 1024px)" srcset="img/d-drive.webp" width="640" height="410">
+                        <img src="img/m-drive.webp" alt="" width="280" height="164">
+                    </picture>
+                </div>
+
+                <a class="hero__btn hero__btn--timer" href="#details" data-deadline="2027-01-31T23:59:59+05:00">
+                    <span class="hero__btn-content">
+                        <span class="hero__btn-part hero__btn-part--left">
+                            <img class="hero__btn-icon hero__btn-icon--cup" src="img/prize2.png" alt="">
+                            <span class="hero__btn-textblock">
+                                <span class="hero__btn-title">ЖҮЛДЕ ҚОРЫ:</span>
+                                <span class="hero__btn-value">7&nbsp;500&nbsp;000&nbsp;₸</span>
+                                <span class="hero__btn-value">2&nbsp;500&nbsp;000&nbsp;Б</span>
+                            </span>
+                        </span>
+
+                        <span class="hero__btn-separator" aria-hidden="true"></span>
+
+                        <span class="hero__btn-part hero__btn-part--right">
+                            <img class="hero__btn-icon hero__btn-icon--clock" src="img/timer.png" alt="">
+                            <span class="hero__btn-textblock hero__btn-textblock2">
+                                <span class="hero__btn-title">МӘРЕГЕ ДЕЙІН:</span>
+
+                                <span class="hero__btn-value hero__btn-timer">
+                                    <span class="t-days">0</span> к.
+                                    <span class="t-hours">0</span> с.
+                                    <span class="t-minutes">0</span> м.
+                                </span>
+                            </span>
+                        </span>
+                    </span>
+                </a>
+
+
+            </div>
+        </section>
+
+        <section id="details" class="stage-section">
+            <div class="link-one link-two">
+                <img src="img/icon.png" width="20" height="20" alt="">
+                <a href="#" class="inline-link">Өткізу шарттары</a>
+            </div>
+            <div class="stage-slide__content">
+                <p><b>5-31 қаңтар</b> аралығында науқанға қатысатын лотереялардың билеттерін
+                    онлайн немесе сату нүктелерінде сатып алыңыз да, жұмсалған әрбір <b>100&nbsp;₸</b> үшін ұпай алыңыз.
+                    Ұпайлар неғұрлым көп болса, рейтингтегі позиция соғұрлым жоғары болады.</p>
+
+                <p class="stage-text-main">Сату нүктесінде сатып алу кезінде сатушы-кеңесшіге телефон нөміріңізді міндетті түрде хабарлаңыз.</p>
+                <p class="stage-prize">
+                    Жүлде қоры: <span>7&nbsp;500&nbsp;000&nbsp;₸&nbsp;+&nbsp;2&nbsp;500&nbsp;000&nbsp;Б</span>
+                </p>
+
+                
+
+                <div class="lotteries">
+                    <h2 class="lotteries__title">Науқанға қатысатын лотереялар</h2>
+                    <ul class="lotteries__grid">
+                        <li class="lotteries__item">
+                            <img class="lotteries__logo" src="img/zhomart3.svg" alt="«Жомарт 3»" width="124"
+                                height="21" style="--w: 123.949">
+                        </li>
+                        <li class="lotteries__item">
+                            <img class="lotteries__logo" src="img/superloto7s.svg" alt="Super Loto 7s"
+                                width="50" height="53" style="--w: 50.1689">
+                        </li>
+                        <li class="lotteries__item">
+                            <img class="lotteries__logo" src="img/777.svg" alt="777" width="100" height="38"
+                                style="--w: 100.338">
+                        </li>
+                        <li class="lotteries__item">
+                            <img class="lotteries__logo" src="img/alga-qazaqstan.svg" alt="Alga, Qazaqstan!"
+                                width="102" height="38" style="--w: 101.813">
+                        </li>
+                        <li class="lotteries__item">
+                            <img class="lotteries__logo" src="img/aksha.svg" alt="Ақша" width="94" height="38"
+                                style="--w: 94.4356">
+                        </li>
+                        <li class="lotteries__item">
+                            <img class="lotteries__logo" src="img/altyn-balyk.svg" alt="Алтын балық"
+                                width="63" height="52" style="--w: 63.4489">
+                        </li>
+                        <li class="lotteries__item">
+                            <img class="lotteries__logo" src="img/cleopatra.svg" alt="Cleopatra" width="94"
+                                height="40" style="--w: 94.4356">
+                        </li>
+                        <li class="lotteries__item">
+                            <img class="lotteries__logo" src="img/pozdravlyayu.svg"
+                                alt="Құттықтаймыз! Поздравляю!" width="103" height="35" style="--w: 103.291">
+                        </li>
+                        <li class="lotteries__item">
+                            <img class="lotteries__logo" src="img/mega-kazino.svg" alt="Мега казино"
+                                width="83" height="49" style="--w: 82.6311">
+                        </li>
+                        <li class="lotteries__item">
+                            <img class="lotteries__logo" src="img/korimdik.svg" alt="Көрімдік" width="88"
+                                height="28" style="--w: 88.2841">
+                        </li>
+                        <li class="lotteries__item">
+                            <img class="lotteries__logo" src="img/mega-kazino-2.svg" alt="Мега казино"
+                                width="81" height="48" style="--w: 81.1566">
+                        </li>
+                        <li class="lotteries__item">
+                            <img class="lotteries__logo" src="img/7s.svg" alt="7s" width="32" height="44"
+                                style="--w: 32.4624">
+                        </li>
+                        <li class="lotteries__item">
+                            <img class="lotteries__logo" src="img/sprint.svg" alt="Спринт" width="89"
+                                height="18" style="--w: 88.5342">
+                        </li>
+                        <li class="lotteries__item">
+                            <img class="lotteries__logo" src="img/super-altyn.svg" alt="Super Алтын"
+                                width="81" height="38" style="--w: 81.1563">
+                        </li>
+                        <li class="lotteries__item">
+                            <img class="lotteries__logo" src="img/taga.svg" alt="Таға" width="80" height="41"
+                                style="--w: 79.6802">
+                        </li>
+                        <li class="lotteries__item">
+                            <img class="lotteries__logo" src="img/5-36.svg" alt="5/36" width="86" height="46"
+                                style="--w: 85.5822">
+                        </li>
+                        <li class="lotteries__item">
+                            <img class="lotteries__logo" src="img/6-49.svg" alt="Loto 6/49" width="74"
+                                height="45" style="--w: 73.7778">
+                        </li>
+                        <li class="lotteries__item">
+                            <img class="lotteries__logo" src="img/telebingo.svg" alt="TeleBingo" width="71"
+                                height="41" style="--w: 70.8268">
+                        </li>
+                        <li class="lotteries__item">
+                            <img class="lotteries__logo" src="img/4-20.svg" alt="4/20" width="77" height="34"
+                                style="--w: 76.7289">
+                        </li>
+                        <li class="lotteries__item lotteries__item--late">
+                            <img class="lotteries__logo" src="img/777-balls.svg" alt="777" width="80"
+                                height="41" style="--w: 79.6805">
+                        </li>
+                        <li class="lotteries__item">
+                            <img class="lotteries__logo" src="img/keno2.svg" alt="KENO 2" width="90"
+                                height="28" style="--w: 90.0094">
+                        </li>
+                        <li class="lotteries__item lotteries__item--late">
+                            <img class="lotteries__logo" src="img/keno.svg" alt="KENO" width="90" height="28"
+                                style="--w: 90.0102">
+                        </li>
+                        <li class="lotteries__item lotteries__item--late lotteries__item--qr">
+                            <img class="lotteries__logo" src="img/altyn.svg" alt="Алтын" width="97"
+                                height="22" style="--w: 97.3868">
+                            <span class="lotteries__qr">QR</span>
+                        </li>
+                        <li class="lotteries__item lotteries__item--late lotteries__item--qr">
+                            <img class="lotteries__logo" src="img/zhailau.svg" alt="Жайлау" width="90"
+                                height="24" style="--w: 90.0117">
+                            <span class="lotteries__qr">QR</span>
+                        </li>
+                        <li class="lotteries__item lotteries__item--late lotteries__item--qr">
+                            <img class="lotteries__logo" src="img/aladdin.svg" alt="Aladdin" width="102"
+                                height="24" style="--w: 101.813">
+                            <span class="lotteries__qr">QR</span>
+                        </li>
+                    </ul>
+                </div>
+
+            </div>
+        </section>
+    </section>
+
+    <section class="rating-section">
+        <div class="rating__stripes-top"></div>
+        <div class="rating__stripes-bottom"></div>
+        <div class="rating__wrap">
+            <div class="rating__bg"></div>
+
+
+            <div class="rating__inner">
+                <div class="rating-header">
+                    <img class="rating-title" src="img/rating-title.png" alt="Рейтинг" width="506" height="146">
+                </div>
+
+                <template id="rating-item">
+                    <div class="rating-item">
+                        <div class="rating-place js-place"></div>
+
+                        <div class="rating-info">
+                            <div class="rating-row">
+                                <span>PLAYER ID</span>
+                                <span>ТЕЛЕФОН</span>
+                                <span>ҰПАЙ САНЫ</span>
+                            </div>
+
+                            <div class="rating-row-2">
+                                <span class="js-id"></span>
+                                <span class="js-phone"></span>
+                                <span class="js-score"></span>
+                            </div>
+                        </div>
+                    </div>
+                </template>
+
+                <div id="rating-list" class="rating-list"></div>
+
+                <div class="download-list">
+                    <a href="#" class="rating-download">ТОЛЫҚ ТІЗІМДІ ЖҮКТЕУ</a>
+                </div>
+
+                <div class="rating__note">
+                    <p>Рейтинг күніне 3 рет жаңартылып отырады.<br>1 рейтинг ұпайы = 100 теңгелік сатып алу</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="check-section">
+
+        <div class="check__stripes-top"></div>
+
+        <div class="check__stripes-bottom"></div>
+        <div class="rating-header">
+            <img class="rating-title" src="img/check-head.png" alt="Тексеру" width="531" height="157">
+        </div>
+
+        <div class="check-card">
+            <h3>Рейтингтегі орынды қалай білуге болады?</h3>
+            <p>
+                Телефон нөміріңізді енгізіңіз де, өз Player ID-іңізді, рейтингтегі позицияңыз бен жинаған ұпайыңызды көріңіз.
+            </p>
+
+            <form id="checkForm" class="check-form" novalidate>
+                <div class="input-wrapper">
+                    <span class="prefix">+7</span>
+                    <input id="checkPhone" class="check-input js-check-phone" type="tel"
+                        aria-label="+7-сіз телефон нөмірі" aria-describedby="checkMessage" inputmode="numeric"
+                        autocomplete="tel-national" maxlength="10" placeholder="7777777777">
+                </div>
+                <button id="checkBtn" class="check-btn js-check-btn" type="submit">
+                    Анықтау
+                </button>
+            </form>
+
+            <ul class="check-result js-check-result">
+                <li>Сіздің Player ID - <span class="js-check-id">—</span></li>
+                <li>Рейтингтегі орын: <span class="js-check-place">—</span></li>
+                <li>Ұпай саны: <span class="js-check-points">—</span></li>
+            </ul>
+
+            <p id="checkMessage" class="check-message js-check-message" aria-live="polite"></p>
+
+        </div>
+    </section>
+
+    <section class="prizes-section">
+        <div class="prizes__stripes-top"></div>
+        <div class="prizes__stripes-bottom"></div>
+        <div class="prizes__inner">
+
+            <div class="prizes-header">
+                <img class="prizes-title" src="img/prizes-title2.png" alt="Жүлделер" width="336" height="84">
+            </div>
+
+            <div class="prizes-list">
+                <div class="prize-item">
+                    <div class="prize-item__bg"></div>
+                    <span class="prize-place">1 орын</span>
+                    <span class="prize-sum">3 000 000 ₸</span>
+                </div>
+
+                <div class="prize-item">
+                    <div class="prize-item__bg"></div>
+                    <span class="prize-place">2 орын</span>
+                    <span class="prize-sum">2 000 000 ₸</span>
+                </div>
+
+                <div class="prize-item">
+                    <div class="prize-item__bg"></div>
+                    <span class="prize-place">3 орын</span>
+                    <span class="prize-sum">1 000 000 ₸</span>
+                </div>
+
+                <div class="prize-item">
+                    <div class="prize-item__bg"></div>
+                    <span class="prize-place">4 орын</span>
+                    <span class="prize-sum">500 000 ₸</span>
+                </div>
+
+                <div class="prize-item">
+                    <div class="prize-item__bg"></div>
+                    <span class="prize-place">5 орын</span>
+                    <span class="prize-sum">300 000 ₸</span>
+                </div>
+
+                <div class="prize-item">
+                    <div class="prize-item__bg"></div>
+                    <span class="prize-place">6 - 7 орын</span>
+                    <span class="prize-sum">200 000 ₸</span>
+                </div>
+
+                <div class="prize-item">
+                    <div class="prize-item__bg"></div>
+                    <span class="prize-place">8 - 10 орын</span>
+                    <span class="prize-sum">100 000 ₸</span>
+                </div>
+
+                <div class="prize-item">
+                    <div class="prize-item__bg"></div>
+                    <span class="prize-place">11 - 15 орын</span>
+                    <span class="prize-sum">100 000 Б</span>
+                </div>
+
+                <div class="prize-item">
+                    <div class="prize-item__bg"></div>
+                    <span class="prize-place">16 - 20 орын</span>
+                    <span class="prize-sum">75 000 Б</span>
+                </div>
+
+                <div class="prize-item">
+                    <div class="prize-item__bg"></div>
+                    <span class="prize-place">21 - 25 орын</span>
+                    <span class="prize-sum">50 000 Б</span>
+                </div>
+
+                <div class="prize-item">
+                    <div class="prize-item__bg"></div>
+                    <span class="prize-place">26 - 50 орын</span>
+                    <span class="prize-sum sum2">2 Гауһар Лотобокс</span>
+                </div>
+
+                <div class="prize-item">
+                    <div class="prize-item__bg"></div>
+                    <span class="prize-place">25 жүлде</span>
+                    <span class="prize-sum sum2">50 000 Б (ұтыс ойын КСГ арқылы)</span>
+                </div>
+            </div>
+
+            
+
+            <p class="prizes-note">
+                «Loto Drive» науқаны<br>
+                2027 жылғы 5-31 қаңтар аралығында өткізіледі.<br>
+                Науқанға қатысатын лотереялардың билеттерін сатып алыңыз.
+            </p>
+
+        </div>
+    </section>
+
+    <section class="faq-section">
+        <div class="faq__stripes-top"></div>
+        <div class="faq__stripes-bottom"></div>
+
+        <div class="faq__inner">
+            <div class="faq-header">
+                <img class="faq-title" src="img/faq-title.png" alt="FAQ" width="464" height="151">
+            </div>
+
+            <div class="faq-list">
+                <div class="faq-item">
+                    <button class="faq-btn" type="button" id="faq-btn-1" aria-expanded="false"
+                        aria-controls="faq-panel-1">
+                        <span class="faq-q">Лотерея билеті қайда сатылады?</span>
+
+                        <span class="faq-ic" aria-hidden="true">
+                            <img class="faq-ic__closed" src="img/faq-ic-blue.png" alt="">
+                            <img class="faq-ic__open" src="img/faq-ic-purple.png" alt="">
+                        </span>
+                    </button>
+
+                    <div class="faq-panel" id="faq-panel-1" role="region" aria-labelledby="faq-btn-1">
+                        <div class="faq-panel__content">
+              <div class="accordeon__content-body">
+                <p>
+                  «Сәтті&nbsp;Жұлдыз»&nbsp;АҚ лотерея билеттерін <a href="#">sz.kz</a> сайтынан, мобильді қосымшадан және картада көрсетілген сауда нүктелерінен сатып алуға болады.
+                </p>
+
+                <div class="signs-box">
+                  <div class="signs-box__item">
+                    <img src="img/sales-points1.svg" alt="" />
+                    <div class="sign">
+                      <p class="signs-box__name">Сауда нүктелерінің тобы</p>
+                    </div>
+                  </div>
+
+                  <div class="signs-box__item">
+                    <img src="img/sales-points2.svg" alt="" />
+                    <div class="sign">
+                      <p class="signs-box__name">Флагмандық нүкте</p>
+                      <p class="signs-box__lead">
+
+                        Лотерея сату және 100 000 теңгеге дейінгі ұтыстарды төлеу нүктесі.
+
+                      </p>
+                    </div>
+                  </div>
+
+                  <div class="signs-box__item">
+                    <img src="img/sales-points3.svg" alt="" />
+                    <div class="sign">
+                      <p class="signs-box__name">Лотерея сату нүктесі</p>
+                      <p class="signs-box__lead">
+
+                        Лотереяларды сату және 23 592 теңгеге дейінгі ұтыстарды төлеу нүктесі.
+
+                      </p>
+                    </div>
+                  </div>
+                </div>
+
+                <figure style="width: 100%; max-width: 350px; margin: 0 auto 1.5em; display: grid; gap: .5em">
+                  <div id="map" class="map"
+                    style="aspect-ratio: 2 / 3; border-radius: var(--radius); overflow: hidden;">
+                  </div>
+                  </figure>
+              </div>
+            </div>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-btn" type="button" id="faq-btn-2" aria-expanded="false"
+                        aria-controls="faq-panel-2">
+                        <span class="faq-q">Науқан туралы</span>
+
+                        <span class="faq-ic" aria-hidden="true">
+                            <img class="faq-ic__closed" src="img/faq-ic-blue.png" alt="">
+                            <img class="faq-ic__open" src="img/faq-ic-purple.png" alt="">
+                        </span>
+                    </button>
+
+                    <div class="faq-panel" id="faq-panel-2" role="region" aria-labelledby="faq-btn-2">
+                        <div class="faq-panel__content">
+              <h3>«LotoDrive» науқанының ұйымдастырушысы кім?</h3>
+              <p>
+
+                Науқан ұйымдастырушысы: «Сәтті Жұлдыз» АҚ. Мекенжайы: Алматы қ.,
+                Медеу ауданы, Жибек Жолы даңғ., 50 үй, 2 корпус
+
+              </p>
+
+              <h3>
+                Науқанға кім қатыса алады?
+              </h3>
+              <p>
+                Кәмелеттік жасқа толған, кез келген лотерея билеттерін сату нүктесінде Player ID (науқанға қатысушының бірегей идентификаторы) дерекқорына тіркелген жеке тұлғалар және <a href="#">sz.kz</a> лотерея платформасының тіркелген пайдаланушылары.
+
+              </p>
+
+              <h3>Науқанның өту мерзімі қандай?</h3>
+              <p>
+                «LotoDrive» науқанының өтілетін мерзімі: 05.01.2027 00:00:01 - 31.01.2027 23:59:59.
+              </p>
+
+              <h3>Науқанға қандай лотереялар қатысады?</h3>
+                            <p><b>Онлайн және сату нүктелеріндегі тиражды лотереялар:</b> <a href="#">TeleBingo</a>, <a href="#">LOTO&nbsp;6/49</a>, <a href="#">5/36</a>, <a href="#">4/20</a>, <a href="#">KENO</a>, <a href="#">KENO&nbsp;2</a> және&nbsp;<a href="#">777</a>.</p>
+                            <br>
+                            <p><b>Сату нүктелеріндегі лездік лотереялар:</b> Мега Казино v2, 7S Avto Loto, Спринт, Көрімдік, Аладдин, Алтын, Таға, Cleopatra, Мега Казино, Ақша, Alga, Qazaqstan!, Құттықтаймыз, 7s, Алтын Балық, SUPER Алтын, 777, Жомарт&nbsp;3.</p>
+                            <br>
+                            <p><b>Сату нүктелеріндегі QR лотереялар:</b> Алтын SZ, Аладдин SZ, Жайлау SZ V.2, Cleopatra SZ.</p>
+
+                            <h3>
+                Науқанға қалай қатысуға болады?
+              </h3>
+              <p>
+                <a href="#">Науқан
+                  шарттарымен танысу.</a><br>
+
+                Кез келген лотерея билеттерін сату нүктесінде Player ID дерекқорына (науқанға қатысушының бірегей
+                идентификаторы) тіркеліңіз немесе sz.kz сайтында (онлайн қатысушылар үшін) тіркеліңіз.
+                <br><br>
+
+                Науқанға қатысатын «Сәтті Жұлдыз» АҚ қағаз лотерея билеттерін сатып алмас бұрын сатушы-консультантқа
+                Player ID базасында тіркелген ұялы телефон нөміріңізді хабарлаңыз.
+                <br><br>
+                2027 жылғы 5 қаңтар (00:00:01) - 31 қаңтар (23:59:59) аралығында науқанға қатысатын лотереялардың билеттерін сатып алыңыз және арнайы беттегі рейтингті қадағалаңыз.
+
+
+                <a href="#">https://sz.kz/ld-4</a>
+              </p>
+            </div>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-btn" type="button" id="faq-btn-3" aria-expanded="false"
+                        aria-controls="faq-panel-3">
+                        <span class="faq-q">Науқан қатысушыларына</span>
+
+                        <span class="faq-ic" aria-hidden="true">
+                            <img class="faq-ic__closed" src="img/faq-ic-blue.png" alt="">
+                            <img class="faq-ic__open" src="img/faq-ic-purple.png" alt="">
+                        </span>
+                    </button>
+
+                    <div class="faq-panel" id="faq-panel-3" role="region" aria-labelledby="faq-btn-3">
+                        <div class="faq-panel__content">
+              <h3>Рейтинг ұпайлары дегеніміз не?</h3>
+              <p>
+
+                Рейтинг ұпайлары - науқан өткізілетін кезеңде науқанға қатысатын лотереялардың билеттерін сатып алғаны үшін берілетін сыйақы.
+
+              </p>
+
+              <h3>
+                Рейтинг дегеніміз не?
+              </h3>
+              <p>
+
+                «Рейтинг» — нақты уақыт режимінде күніне 3 рет өзгеретін науқанға қатысушының сандық көрсеткіші.
+
+              </p>
+
+              <h3>
+                Рейтинг қалай саналады?
+              </h3>
+              <p>
+                1 рейтинг ұпайы = 100 теңге.
+              </p>
+            </div>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-btn" type="button" id="faq-btn-4" aria-expanded="false"
+                        aria-controls="faq-panel-4">
+                        <span class="faq-q">Науқан жүлде қоры</span>
+
+                        <span class="faq-ic" aria-hidden="true">
+                            <img class="faq-ic__closed" src="img/faq-ic-blue.png" alt="">
+                            <img class="faq-ic__open" src="img/faq-ic-purple.png" alt="">
+                        </span>
+                    </button>
+
+                    <div class="faq-panel" id="faq-panel-4" role="region" aria-labelledby="faq-btn-4">
+                        <div class="faq-panel__content">
+              <p class="faq-main">
+                Жалпы науқан жүлде қоры 7 500 000 теңге + 2 500 000 Бонус.</p>
+
+              <p>1 орын – 3 000 000 теңге;</p>
+              <p>2 орын – 2 000 000 теңге;</p>
+              <p>3 орын – 1 000 000 теңге;</p>
+              <p>4 орын – 500 000 теңге;</p>
+              <p>5 орын – 300 000 теңге;</p>
+              <p>6 - 7 орын – 200 000 теңге;</p>
+              <p>8 - 10 орын – 100 000 теңге;</p>
+              <p>11 - 15 орын – 100 000 Бонус;</p>
+              <p>16 - 20 орын – 75 000 Бонус;</p>
+              <p>21 - 25 орын – 50 000 Бонус;</p>
+              <p>26 - 50 орын – 2 Гауһар Лотобокс;</p>
+              <p>50 000 Бонустан - 25 жүлде (ұтыс ойын 100 немесе одан да көп балл жинағандар арасында кездейсоқ сандар
+                генераторы арқылы)</p>
+            </div>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-btn" type="button" id="faq-btn-5" aria-expanded="false"
+                        aria-controls="faq-panel-5">
+                        <span class="faq-q">Науқан жеңімпаздары</span>
+
+                        <span class="faq-ic" aria-hidden="true">
+                            <img class="faq-ic__closed" src="img/faq-ic-blue.png" alt="">
+                            <img class="faq-ic__open" src="img/faq-ic-purple.png" alt="">
+                        </span>
+                    </button>
+
+                    <div class="faq-panel" id="faq-panel-5" role="region" aria-labelledby="faq-btn-5">
+                        <div class="faq-panel__content">
+              <h3>
+                Науқан жеңімпаздары қалай анықталады?
+              </h3>
+              <p>
+                1-ші орыннан 50-ші орынға дейінгі науқан жеңімпаздары науқан кезеңінде жиналған ұпайлар санына
+                негізделген жалпы рейтинг негізінде анықталады.
+              </p> <br>
+              <p>
+                Қосымша 50 000 Бонус алатын 25 жеңімпаз кездейсоқ сандар генераторының көмегімен, науқан аяқталғаннан
+                кейін, Satty Zhuldyz «YouTube арнасында» тікелей эфир кезінде анықталады.
+              </p>
+
+              <h3>
+                Жеңімпаз қатысушылардың тізімін қайдан және қашан көруге болады?
+              </h3>
+              <p>
+
+
+                Науқан нәтижелері 2027 жылғы 6 ақпанда
+                <a href="#">https://sz.kz/ld-4</a>
+                парақшасында жеңімпаздың
+                жасырылған телефон нөмірі көрсетілген жеңімпаздар тізімі түрінде (мысалы: 7 700 0* *000) соңғы
+                берілген ұпайдың күні мен уақытын көрсететін рейтингтік
+                позициясы түрінде орналастырылады.
+
+
+              </p> <br>
+              <p>
+
+
+                Рейтинг ұпайларын және рейтингтегі қорытынды позицияны есептеу бойынша науқанға қатысушылардан
+                шағымдар мен ескертулер науқанға қатысушының байланыс орталығына <a href="tel:+70000000000">0&nbsp;000&nbsp;000&nbsp;00&nbsp;00</a> телефоны арқылы 2027 жылғы 5 ақпаннан кешіктірмей науқанның ресми қорытындылары жарияланғанға дейін қабылданады.
+
+
+
+              </p> <br>
+              <p>
+                2027 жылғы 6 ақпанда сағат 16:00-де Satty Zhuldyz «YouTube арнасында» 100 немесе одан да көп ұпай жинаған
+                барлық қатысушылар арасында 50 000 бонустан тұратын 25 жүлденің ұтыс ойыны өтеді. Ұтыс ойыны кездейсоқ
+                сандар генераторы арқылы жүзеге асырылады.
+              </p>
+            </div>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-btn" type="button" id="faq-btn-6" aria-expanded="false"
+                        aria-controls="faq-panel-6">
+                        <span class="faq-q">Науқан жеңімпаздарын марапаттау туралы</span>
+
+                        <span class="faq-ic" aria-hidden="true">
+                            <img class="faq-ic__closed" src="img/faq-ic-blue.png" alt="">
+                            <img class="faq-ic__open" src="img/faq-ic-purple.png" alt="">
+                        </span>
+                    </button>
+
+                    <div class="faq-panel" id="faq-panel-6" role="region" aria-labelledby="faq-btn-6">
+                        <div class="faq-panel__content">
+              <p>
+
+                Жеңімпаздар өз жүлделерін 2027 жылғы 6 наурызға дейінгі мерзімде ұйымдастырушының кеңсесінде рәсімдеп,
+                ала алады. Көрсетілген күннен кейін ұтыс талап етілмеген болып саналады және жеңімпазға берілмейді.
+              </p>
+              <br>
+              <p>
+                Ұтысты рәсімдеу үшін жеңімпаз мына құжаттарды ұсынуы керек:
+              </p>
+              <ul>
+                <li>Жеке куәлік.</li>
+                <li> Жеңімпаз Player ID тіркеу кезінде көрсетілген ұялы нөміріне келген растау SMS коды.</li>
+                <li>Банк шотының барын растау арқылы – IBAN.</li>
+              </ul>
+
+              <p>
+                Қатысушы-жеңімпаздарға Бонустар мен Лотобокстар науқан Ұйымдастырушысы нәтижелер жарияланған күннен
+                бастап 10 жұмыс күні ішінде жеке әмияндарына есептеледі. Науқан нәтижелері бойынша бір рет қана. 1 Бонус
+                = 1 теңге.
+                Бонустарды әмияннан шығару мүмкін емес.
+              </p>
+              <br>
+              <p>Бонустардың қолданылу мерзімі-есептелген сәттен бастап 30 күнтізбелік күн.</p>
+              <br>
+              <p>
+                Жинақталған бонус сомасын тек <a href="#">www.sz.kz</a>
+                ресми интернет-ресурсында көрсетілген TeleBingo, 6/49, 5/36, 4/20, KENO, KENO2, Space
+                Coin тізіміне сәйкес электрондық лотерея билеттерін сатып алу үшін пайдалануға болады.
+              </p>
+              <br>
+              <p>
+                Әр Лотобокста бонустардың кездейсоқ саны бар. Пайдаланушы бонустардың нақты санын Лотобоксты ашу
+                (белсендіру) кезінде біле алады. Гауһар Лотобокста 1500-ден 6000-ға дейін Бонус бар.
+              </p>
+
+              <h3> Алынған ақшалай сыйлық үшін салық төлеу керек пе?</h3>
+              <p>
+
+                ҚР Салық заңнамасына сәйкес АЕК мөлшерінің 6 еселенген мөлшерінен асатын ұтыстарға төлем көзінен жеке
+                табыс салығы салынады. Табыс салығын төлеу ұтысты алған кезде ҚР қолданыстағы Салық кодексіне сәйкес
+                лотереяға қатысушының ұтыс сомасынан салық сомасын
+                ұстап қалу түрінде жүргізіледі.
+              </p>
+              <br>
+              <p>
+                Жеңімпаз ақшалай ұтысты ЖТС мөлшерінде ұсталынғаннан кейін алады:
+
+              </p>
+              <ul>
+                <li>Қазақстан Республикасы резиденті үшін - 10%.</li>
+                <li>Қазақстан Республикасы резиденті емес тұлға үшін - 20%.</li>
+              </ul>
+            </div>
+                    </div>
+                </div>
+
+
+            </div>
+    </section>
+
+
+
+    <script src="js/js3.js" defer></script>
+
+</body>
+
+</html>

@@ -1,0 +1,347 @@
+<!doctype html>
+<html lang="kk">
+<head>
+    <script src="js/demo-api.js"></script>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Жаңа Жылдық Тойбастар — TeleBingo</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Comfortaa:wght@300..700&family=Inter:wght@500;600&family=Montserrat+Alternates:wght@500&family=Montserrat:wght@400&family=Numans&family=Nunito:wght@400;500;600;700;800&family=Oswald:wght@700&display=swap">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/animations.css">
+  <script src="js/main.js" defer></script>
+  <script src="js/animations.js" defer></script>
+</head>
+<body>
+<main class="lp-page tb-page">
+
+  <div class="tb-snowfall" aria-hidden="true"><canvas class="tb-snowfall__canvas"></canvas></div>
+
+  <section class="tb-hero">
+    <div class="tb-decor" aria-hidden="true">
+      <div class="tb-hero__bg-fill tb-d-only"></div>
+      <div class="tb-hero__bg">
+        <picture>
+          <source media="(min-width: 1024px)" srcset="img/hero-bg.jpg">
+          <img class="tb-hero__bg-img" src="img/hero-bg-m.jpg" alt="" width="1285" height="725" fetchpriority="high" data-anim="zoom-out" data-anim-duration="1600">
+        </picture>
+      </div>
+      <div class="tb-hero__shade tb-hero__shade--top"></div>
+      <div class="tb-hero__shade tb-hero__shade--left"></div>
+      <div class="tb-hero__shade tb-hero__shade--right"></div>
+      <div class="tb-hero__band"></div>
+      <div class="tb-hero__glow"></div>
+      <div class="tb-hero__fade"></div>
+      <div class="tb-hero__fade-solid"></div>
+      <div class="tb-snow tb-d-only" style="--x:-517.63px;--y:-22px"></div>
+      <div class="tb-snow tb-m-only" style="--x:-367px;--y:-317.58px"></div>
+      <div class="tb-snow tb-m-only" style="--x:-367px;--y:312.42px"></div>
+      <div class="tb-garland tb-garland--cl tb-d-only" style="--y:493px;--w:627px;--h:804px"><img src="img/garland-h6.png" alt="" width="627" height="804"></div>
+      <div class="tb-garland tb-garland--cr tb-d-only" style="--y:507px;--w:620px;--h:790px"><img src="img/garland-h7.png" alt="" width="620" height="790"></div>
+      <div class="tb-garland-ext tb-garland-ext--l tb-d-only"></div>
+      <div class="tb-garland-ext tb-garland-ext--r tb-d-only"></div>
+      <div class="tb-garland-ext tb-garland-ext--m tb-m-only"></div>
+      <div class="tb-garland tb-garland--left tb-m-only" style="--y:358.53px;--x:-146.16px;--w:588.12px;--h:603.95px"><img src="img/garland-m9.png" alt="" width="588" height="604"></div>
+    </div>
+
+    <div class="tb-container tb-hero__inner">
+      <img class="tb-hero__logo" src="img/logo-telebingo.svg" alt="TeleBingo" width="149" height="89" data-anim="fade-down">
+      <div class="tb-hero__text">
+        <h1 class="tb-hero__title" data-anim="fade-up">Жаңа Жылдық <br>Тойбастар</h1>
+        <div class="tb-hero__info">
+          <p class="tb-hero__prize" data-anim="fade-up" data-anim-delay="120"><span class="tb-hero__prize-label">Акцияның жүлде қоры </span><span class="tb-hero__prize-sum"><span class="tb-hero__prize-num">55&nbsp;000&nbsp;000 </span><span class="tb-hero__prize-cur">₸</span><span class="tb-stars" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span></span></p>
+          <div class="tb-hero__chips" data-anim-stagger="120">
+            <div class="tb-hero__chips-row">
+              <span class="tb-chip" data-anim="zoom-in">2 пәтер</span>
+              <span class="tb-chip" data-anim="zoom-in">Автокөлік</span>
+            </div>
+            <span class="tb-chip" data-anim="zoom-in">Ақшалай ұтыстар</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="tb-hero__cta">
+        <a class="tb-btn tb-btn--hero" href="#tb-how" data-scroll data-anim="zoom-in"><span>Қатысу</span></a>
+        <div class="tb-timer" data-deadline="2027-01-10T10:00:00+05:00" data-aria-label="Ұтыс ойынына дейін {d} күн {h} сағат {m} минут" data-anim="zoom-in" data-anim-delay="150">
+          <p class="tb-timer__title">Ұтыс ойынына дейін</p>
+          <div class="tb-timer__box" role="timer" aria-live="off">
+            <div class="tb-timer__group">
+              <span class="tb-timer__label">күн</span>
+              <span class="tb-timer__cards" data-unit="days"><span class="tb-timer__card tb-timer__card--l"><span class="tb-timer__digit">2</span></span><span class="tb-timer__card tb-timer__card--r"><span class="tb-timer__digit">1</span></span></span>
+            </div>
+            <div class="tb-timer__group">
+              <span class="tb-timer__label">сағат</span>
+              <span class="tb-timer__cards" data-unit="hours"><span class="tb-timer__card tb-timer__card--l"><span class="tb-timer__digit">1</span></span><span class="tb-timer__card tb-timer__card--r"><span class="tb-timer__digit">8</span></span></span>
+            </div>
+            <div class="tb-timer__group">
+              <span class="tb-timer__label">минут</span>
+              <span class="tb-timer__cards" data-unit="minutes"><span class="tb-timer__card tb-timer__card--l"><span class="tb-timer__digit">5</span></span><span class="tb-timer__card tb-timer__card--r"><span class="tb-timer__digit">4</span></span></span>
+            </div>
+          </div>
+        </div>
+        <a class="tb-hero__list" href="#" data-anim="fade">
+          <img src="img/ic-doc-white.svg" alt="" width="20" height="20"><span>Қатысушылар тізімі</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <section class="tb-how" id="tb-how">
+    <div class="tb-decor" aria-hidden="true">
+      <div class="tb-snow tb-d-only" style="--x:-517.63px;--y:-76px"></div>
+      <div class="tb-snow tb-m-only" style="--x:-367px;--y:175.42px"></div>
+      <div class="tb-garland tb-garland--right tb-d-only" style="--y:319.9px;--w:256px;--h:739px"><img src="img/garland-3.png" alt="" width="256" height="739" loading="lazy"></div>
+      <div class="tb-garland tb-garland--left tb-d-only" style="--y:116px;--w:77px;--h:251px"><img src="img/garland-9.png" alt="" width="77" height="251" loading="lazy"></div>
+      <div class="tb-garland tb-garland--left tb-d-only" style="--y:899px;--w:239px;--h:843px"><img src="img/garland-4.png" alt="" width="239" height="843" loading="lazy"></div>
+      <div class="tb-garland tb-garland--right tb-m-only" style="--y:577px;--x:-362.58px;--w:472.58px;--h:521.17px"><img src="img/garland-m10.png" alt="" width="473" height="521" loading="lazy"></div>
+      <div class="tb-flake tb-d-only" style="--x:-82px;--y:6px;--w:231.95px;--h:262px"><img src="img/sf1.png" alt="" width="232" height="262" loading="lazy"></div>
+      <div class="tb-flake tb-flake--rev tb-d-only" style="--x:1355px;--y:464px;--w:236px;--h:222px"><img src="img/sf2.png" alt="" width="236" height="222" loading="lazy"></div>
+    </div>
+
+    <div class="tb-container">
+      <h2 class="tb-title" data-anim="fade-up">Қалай қатысуға <br>болады?</h2>
+
+      <div class="tb-tabs" role="tablist" aria-label="Билет түрі" data-anim="fade-up">
+        <button class="tb-tabs__btn" type="button" role="tab" id="tb-tab-online" aria-controls="tb-panel-online" aria-selected="true">
+          <img class="tb-tabs__ic tb-tabs__ic--on" src="img/ic-bauble-active.svg" alt="" width="26" height="26">
+          <img class="tb-tabs__ic tb-tabs__ic--off" src="img/ic-bauble.svg" alt="" width="26" height="26">
+          <span class="tb-tabs__text">Онлайн билет</span>
+        </button>
+        <button class="tb-tabs__btn" type="button" role="tab" id="tb-tab-paper" aria-controls="tb-panel-paper" aria-selected="false" tabindex="-1">
+          <img class="tb-tabs__ic tb-tabs__ic--on" src="img/ic-bauble-active.svg" alt="" width="26" height="26">
+          <img class="tb-tabs__ic tb-tabs__ic--off" src="img/ic-bauble.svg" alt="" width="26" height="26">
+          <span class="tb-tabs__text">Қағаз билет</span>
+        </button>
+      </div>
+
+      <div class="tb-panel" id="tb-panel-online" role="tabpanel" aria-labelledby="tb-tab-online" tabindex="0">
+        <div class="tb-cards" data-anim-stagger="120">
+          <article class="tb-card" data-anim="fade-up">
+            <div class="tb-card__head">
+              <img class="tb-card__icon tb-card__icon--ticket" src="img/ic-ticket.svg" alt="" width="51" height="40" loading="lazy">
+              <h3 class="tb-card__title">TeleBingo-ның 8 билетін сатып алыңыз</h3>
+            </div>
+            <p class="tb-card__text tb-card__text--mix"><span class="tb-card__t">Науқанға </span><b class="tb-card__b">5&nbsp;600&nbsp;теңгеге (8&nbsp;билет)</b><span class="tb-card__t"> еселі әрбір сатып алу қатысады</span></p>
+          </article>
+          <article class="tb-card" data-anim="fade-up">
+            <div class="tb-card__head">
+              <img class="tb-card__icon tb-card__icon--play" src="img/ic-play.svg" alt="" width="51" height="40" loading="lazy">
+              <h3 class="tb-card__title">Трансляцияны көріңіз</h3>
+            </div>
+            <p class="tb-card__text">Ұтыс ойынын 2027 жылғы 10&nbsp;қаңтар күні сағат&nbsp;10:00-де "31 Арна" телеарнасының, VK, YouTube арналарының тікелей эфирінде бақылаңыз</p>
+          </article>
+        </div>
+        <div class="tb-panel__foot">
+          <a class="tb-btn tb-btn--main" href="#" data-anim="zoom-in"><span>қатысу</span></a>
+        </div>
+      </div>
+
+      <div class="tb-panel" id="tb-panel-paper" role="tabpanel" aria-labelledby="tb-tab-paper" tabindex="0" hidden>
+        <div class="tb-cards">
+          <article class="tb-card tb-card--tall">
+            <div class="tb-card__head">
+              <img class="tb-card__icon tb-card__icon--ticket" src="img/ic-ticket.svg" alt="" width="51" height="40" loading="lazy">
+              <h3 class="tb-card__title">TeleBingo-ның 8 билетін <br class="tb-d-only">сату нүктесінен сатып алыңыз</h3>
+            </div>
+            <p class="tb-card__text tb-card__text--mix"><span class="tb-card__t">Науқанға </span><b class="tb-card__b">5&nbsp;600&nbsp;теңгеге (8&nbsp;билет)</b><span class="tb-card__t"> еселі әрбір сатып алу қатысады</span></p>
+          </article>
+          <article class="tb-card tb-card--tall">
+            <div class="tb-card__head">
+              <img class="tb-card__icon tb-card__icon--phone" src="img/ic-phone.svg" alt="" width="36" height="45" loading="lazy">
+              <h3 class="tb-card__title">Телефон нөмірі бойынша <br class="tb-d-only">тіркеуден өтіңіз</h3>
+            </div>
+            <p class="tb-card__text tb-card__text--regular">Акцияға қатысу үшін билеттерді сатып алу кезінде телефон нөміріңізді сатушы-кеңесшіге міндетті түрде хабарлаңыз</p>
+          </article>
+          <article class="tb-card">
+            <div class="tb-card__head">
+              <img class="tb-card__icon tb-card__icon--play" src="img/ic-play.svg" alt="" width="51" height="40" loading="lazy">
+              <h3 class="tb-card__title">Трансляцияны көріңіз</h3>
+            </div>
+            <p class="tb-card__text">Ұтыс ойынын 2027 жылғы 10&nbsp;қаңтар күні сағат&nbsp;10:00-де "31 Арна" телеарнасының, VK, YouTube арналарының тікелей эфирінде бақылаңыз</p>
+          </article>
+        </div>
+        <div class="tb-panel__foot">
+          <article class="tb-card tb-card--where">
+            <div class="tb-card__head">
+              <img class="tb-card__icon tb-card__icon--pin" src="img/ic-pin.svg" alt="" width="35" height="42" loading="lazy">
+              <h3 class="tb-card__title">Билетті қайдан сатып алуға болады?</h3>
+            </div>
+            <p class="tb-card__text tb-d-only">Қағаз лотерея билеттерін сауда нүктелерінен сатып алуға болады. <br>Біздің сауда нүктелерінің орналасқан жерінің картасын арнайы парақшадан табуға болады.</p>
+            <p class="tb-card__text tb-card__text--muted tb-m-only">Қағаз лотерея билеттерін сауда нүктелерінен сатып алуға болады. Біздің сауда нүктелерінің орналасқан жерінің картасын арнайы парақшадан табуға болады</p>
+            <a class="tb-btn tb-btn--light" href="#"><span>Сату нүктелерінің картасы</span></a>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="tb-draw" id="tb-draw">
+    <div class="tb-decor" aria-hidden="true">
+      <div class="tb-snow tb-d-only" style="--x:-517.63px;--y:-97px"></div>
+      <div class="tb-snow tb-d-only" style="--x:-517.63px;--y:1153px"></div>
+      <div class="tb-snow tb-m-only" style="--x:-367px;--y:112.42px"></div>
+      <div class="tb-snow tb-m-only" style="--x:-367px;--y:742.42px"></div>
+      <div class="tb-garland tb-garland--right tb-d-only" style="--y:478px;--w:138px;--h:774px"><img src="img/garland-7.png" alt="" width="138" height="774" loading="lazy"></div>
+      <div class="tb-garland tb-garland--left tb-d-only" style="--y:1163px;--w:133px;--h:437px"><img src="img/garland-6.png" alt="" width="133" height="437" loading="lazy"></div>
+      <div class="tb-garland tb-garland--left tb-m-only" style="--y:875px;--x:-368px;--w:454.58px;--h:506.28px"><img src="img/garland-m11.png" alt="" width="455" height="506" loading="lazy"></div>
+      <div class="tb-flake tb-d-only" style="--x:1152px;--y:75px;--w:168.58px;--h:190.42px"><img src="img/sf6.png" alt="" width="169" height="190" loading="lazy"></div>
+      <div class="tb-flake tb-flake--rev tb-d-only" style="--x:-73px;--y:210px;--w:202px;--h:222px"><img src="img/sf3.png" alt="" width="202" height="222" loading="lazy"></div>
+      <div class="tb-flake tb-d-only" style="--x:233px;--y:1013px;--w:236px;--h:222px"><img src="img/sf4.png" alt="" width="236" height="222" loading="lazy"></div>
+      <div class="tb-flake tb-flake--rev tb-d-only" style="--x:1188px;--y:1324px;--w:145.59px;--h:160px"><img src="img/sf5.png" alt="" width="146" height="160" loading="lazy"></div>
+    </div>
+
+    <div class="tb-container">
+      <h2 class="tb-title" data-anim="fade-up">Ұтыс ойыны қалай <br class="tb-m-only">өткізіледі?</h2>
+
+      <article class="tb-card tb-card--number" data-anim="fade-up">
+        <div class="tb-card__head">
+          <img class="tb-card__icon tb-card__icon--ticket" src="img/ic-ticket.svg" alt="" width="51" height="40" loading="lazy">
+          <h3 class="tb-card__title">Ұтыс ойынының нөмірі</h3>
+        </div>
+        <p class="tb-card__text tb-d-only">5&nbsp;600 теңгеге (8 TeleBingo билеті) еселі әрбір сатып алуға автоматты түрде «Ұтыс ойынының нөмірі» беріледі, ол бойынша акция жеңімпаздары анықталады</p>
+        <p class="tb-card__text tb-card__text--mix tb-card__text--muted tb-m-only"><b class="tb-card__b">5&nbsp;600&nbsp;теңгеге (8&nbsp;билет)</b><span class="tb-card__t"> еселі әрбір сатып алуға автоматты түрде «Ұтыс ойынының нөмірі» беріледі, ол бойынша акция жеңімпаздары анықталады</span></p>
+      </article>
+
+      <div class="tb-check" data-check data-api="demo-api/registrations" data-promo-id="DEMO" data-per-slide="3" data-msg-short="Нөмір +7-ден кейін 10 цифрдан тұруы керек, мысалы 7772777777." data-msg-empty="Телефон нөмірін енгізіңіз: +7-ден кейін 10 цифр." data-msg-none="Сіз акцияға қатыспайсыз." data-msg-fail="Нөмірді тексеру мүмкін болмады. Сәл кейінірек қайталап көріңіз." data-msg-page="Бет" data-anim="fade-up">
+        <div class="tb-check__head">
+          <div class="tb-check__texts">
+            <h3 class="tb-check__title">Ұтыс ойынының нөмірін қалай білуге болады?</h3>
+            <p class="tb-check__lead">Телефон нөміріңізді енгізіп, <br class="tb-m-only">ұтыс ойынының нөмірін біліңіз.</p>
+          </div>
+          <form class="tb-check__form" novalidate>
+            <label class="tb-visually-hidden" for="tb-phone">Телефон нөмірі +7-сіз, 10 цифр</label>
+            <div class="tb-check__field">
+              <span class="tb-check__prefix" aria-hidden="true">+7</span>
+              <input class="tb-check__input" id="tb-phone" name="phone" type="tel" inputmode="numeric" autocomplete="tel-national" placeholder="7772777777" aria-describedby="tb-phone-msg">
+            </div>
+            <button class="tb-check__btn" type="submit"><span>Анықтау</span></button>
+          </form>
+        </div>
+        <p class="tb-check__msg" id="tb-phone-msg" role="status" aria-live="polite" hidden></p>
+
+        <div class="tb-check__result" hidden>
+          <div class="tb-check__slides"></div>
+          <div class="tb-check__nav" hidden>
+            <button class="tb-check__arrow tb-check__arrow--prev" type="button" aria-label="Алдыңғы нөмірлер">‹</button>
+            <div class="tb-check__dots"></div>
+            <button class="tb-check__arrow tb-check__arrow--next" type="button" aria-label="Келесі нөмірлер">›</button>
+          </div>
+        </div>
+
+        <template class="tb-check__tpl">
+          <ul class="tb-check__reg">
+            <li><span>Ұтыс ойынының нөмірі - </span><span data-field="id"></span></li>
+            <li><span>Тапсырыс нөмірі: </span><span data-field="ticket"></span></li>
+            <li><span>Мәртебесі: </span><b data-field="regStatus"></b></li>
+          </ul>
+        </template>
+      </div>
+
+      <div class="tb-members" data-anim="fade-up">
+        <h3 class="tb-members__title">Ұтыс ойынына қатысушылар 10.01.2027</h3>
+        <p class="tb-members__lead tb-d-only">Тізімді жаңарту 1&nbsp;тәулігіне бір рет 07:00-де жүзеге асырылады.</p>
+        <p class="tb-members__lead tb-m-only">Тізімді жаңарту 1&nbsp;тәулігіне <br>бір рет 07:00-де жүзеге асырылады</p>
+        <div class="tb-members__btns">
+          <a class="tb-btn tb-btn--doc" href="#">
+            <img src="img/ic-doc-dark.svg" alt="" width="24" height="24"><span>Тізімді жүктеу</span>
+          </a>
+          <a class="tb-btn tb-btn--members" href="#" data-tab-only="online"><span>қатысу</span></a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="tb-faq" id="tb-faq">
+    <div class="tb-decor" aria-hidden="true">
+      <div class="tb-snow tb-m-only" style="--x:-367px;--y:257.42px"></div>
+      <div class="tb-garland tb-garland--left tb-d-only" style="--y:594.9px;--w:378px;--h:725px"><img src="img/garland-5.png" alt="" width="378" height="725" loading="lazy"></div>
+      <div class="tb-garland tb-garland--right tb-d-only" style="--y:769.4px;--w:123px;--h:538px"><img src="img/garland-8.png" alt="" width="123" height="538" loading="lazy"></div>
+      <div class="tb-flake tb-d-only" style="--x:-72px;--y:270.4px;--w:188.58px;--h:213.01px"><img src="img/sf8.png" alt="" width="189" height="213" loading="lazy"></div>
+      <div class="tb-flake tb-flake--rev tb-d-only" style="--x:1168px;--y:534.4px;--w:152.02px;--h:143px"><img src="img/sf7.png" alt="" width="152" height="143" loading="lazy"></div>
+    </div>
+
+    <div class="tb-container">
+      <h2 class="tb-title tb-title--faq" data-anim="fade-up">Жиі қойылатын <br>сұрақтар</h2>
+
+      <div class="lp-faq tb-faq__list" data-accordion="single">
+        <div class="lp-faq__item tb-faq__item" data-anim="fade-up">
+          <h3 class="lp-faq__q tb-faq__q">
+            <button class="lp-faq__btn tb-faq__btn" type="button" id="tb-faq-1-btn" aria-expanded="false" aria-controls="tb-faq-1">
+              <span class="tb-faq__text">Ұтыс ойыны қалай өтеді?</span><span class="lp-faq__icon tb-faq__icon" aria-hidden="true"><img src="img/ic-tree.svg" alt="" width="30" height="30"></span>
+            </button>
+          </h3>
+          <div class="lp-faq__a tb-faq__a" id="tb-faq-1" role="region" aria-labelledby="tb-faq-1-btn" hidden>
+            <div class="lp-faq__a-inner tb-faq__a-inner">
+              <p>2027 жылғы 10 қаңтарда "31 Арна" телеарнасының тікелей эфирінде сағат 10:00-де өтетін "TeleBingo" бағдарламасында әрқайсысы 20&nbsp;000&nbsp;000 ₸ тұратын 2 пәтер, 10&nbsp;000&nbsp;000 ₸ тұратын автокөлік және әрқайсысы 1&nbsp;000&nbsp;000 ₸ тұратын 5 ақшалай ұтыс ойнатамыз. Ұтыс ойынына 5&nbsp;600 теңге және одан жоғары сомадағы түбіртектер қатысады.</p>
+            </div>
+          </div>
+        </div>
+        <div class="lp-faq__item tb-faq__item" data-anim="fade-up">
+          <h3 class="lp-faq__q tb-faq__q">
+            <button class="lp-faq__btn tb-faq__btn" type="button" id="tb-faq-2-btn" aria-expanded="false" aria-controls="tb-faq-2">
+              <span class="tb-faq__text tb-faq__text--multi">Ақшалай ұтыстар ойыны <br>қалай өткізіледі?</span><span class="lp-faq__icon tb-faq__icon" aria-hidden="true"><img src="img/ic-tree.svg" alt="" width="30" height="30"></span>
+            </button>
+          </h3>
+          <div class="lp-faq__a tb-faq__a" id="tb-faq-2" role="region" aria-labelledby="tb-faq-2-btn" hidden>
+            <div class="lp-faq__a-inner tb-faq__a-inner">
+              <p>5&nbsp;600&nbsp;теңге сомасындағы әрбір сатып алуға (8 TeleBingo билеті) «Жаңа жылдық Тойбастар» акциясының жеңімпаздарын анықтау үшін пайдаланылатын «Ұтыс нөмірі» беріледі.</p>
+              <p>Ұялы телефон нөміріне сатып алу саны шектеусіз.</p>
+              <p>29 қарашадан 10 қаңтарға дейін сатып алынған TeleBingo билеттерін (8 немесе одан да көп) сатып алуға арналған барлық түбіртектер 10 қаңтардағы ұтыс ойынына қатысады.</p>
+              <p>10 қаңтарда «31 АРНА» телеарнасының тікелей эфирінде сағат 10:00-де "TeleBingo" бағдарламасында ұтыс ойынының шарттарына сәйкес келетін барлық түбіртектер арасында әрқайсысы 20&nbsp;000&nbsp;000&nbsp;₸ тұратын 2 пәтер, 10&nbsp;000&nbsp;000&nbsp;₸ тұратын автокөлік және әрқайсысы 1&nbsp;000&nbsp;000&nbsp;₸ тұратын 5 ақшалай ұтыс ойнатылады.</p>
+              <p>Жеңімпазды анықтау кездейсоқ сандар генераторы арқылы жүзеге асырылады.</p>
+              <p>Егер ұтыс чегі мен лотерея билетін (тек қағаз билеттер үшін) қандай да бір себептермен (жоғалту және т.б.) жеңімпаз ұсына алмаса, онда «Жаңа жылдық Тойбастар» ұтысы лотерея операторының қалауы бойынша ойнатылады.</p>
+              <p>Жеңімпаз ақпараттарды көпшілікке жариялау мақсатында Лотерея операторымен төлемдерсіз жеке деректерді және Жеңімпаз туралы басқа ақпаратты жинауға және өңдеуге келісімге қол қоюға міндеттенеді; соның ішінде жеңімпаздың аты−жөнін, суретін (фотосуреттерді қоса), бейнелеу туындыларын (видеоны қоса) және басқа құжаттарды, жазбаларды (сұхбаттарды қоса) жасау, жариялау, көбейту және тарату. Жеңімпаздың келісімі Оператордың формасында және шарттарында (келісімнің мерзімі мен мақсаттары, жариялау және тарату орны мен әдісін қоса) беріледі.</p>
+            </div>
+          </div>
+        </div>
+        <div class="lp-faq__item tb-faq__item" data-anim="fade-up">
+          <h3 class="lp-faq__q tb-faq__q">
+            <button class="lp-faq__btn tb-faq__btn" type="button" id="tb-faq-3-btn" aria-expanded="false" aria-controls="tb-faq-3">
+              <span class="tb-faq__text">Ұтысты қалай алуға болады?</span><span class="lp-faq__icon tb-faq__icon" aria-hidden="true"><img src="img/ic-tree.svg" alt="" width="30" height="30"></span>
+            </button>
+          </h3>
+          <div class="lp-faq__a tb-faq__a" id="tb-faq-3" role="region" aria-labelledby="tb-faq-3-btn" hidden>
+            <div class="lp-faq__a-inner tb-faq__a-inner">
+              <ol>
+                <li>«TeleBingo» тираждық ұтыс ойынын өткізу шарттарына сәйкес, ұтысты талап ету мерзімі ұтыс ойыны өткізілген күннен бастап 180 күнді құрайды.</li>
+                <li>Ұтысты алу үшін Жеңімпазға төмендегілерді ұсыну қажет:
+                  <ul>
+                    <li>«Жаңа жылдық Тойбастар» ұтыс ойынына қатысқан лотерея билеттері мен чектің түпнұсқасы (тек қағаз билеттер үшін)</li>
+                    <li>жеке куәлік</li>
+                    <li>барлық құжаттарды толтыру</li>
+                  </ul>
+                </li>
+                <li>ЖТС төлеу ҚР Салық заңнамасына сәйкес жүзеге асырылады: ҚР резиденттері үшін ұтыс сомасының 10% мөлшерінде, ҚР резидент еместері үшін ұтыс сомасының 20% мөлшерінде.</li>
+              </ol>
+            </div>
+          </div>
+        </div>
+        <div class="lp-faq__item tb-faq__item" data-anim="fade-up">
+          <h3 class="lp-faq__q tb-faq__q">
+            <button class="lp-faq__btn tb-faq__btn" type="button" id="tb-faq-4-btn" aria-expanded="false" aria-controls="tb-faq-4">
+              <span class="tb-faq__text tb-faq__text--multi tb-d-only">Ұтып алу мүмкіндігін қалай арттыруға болады?</span><span class="tb-faq__text tb-m-only">Ұтып алу мүмкіндігін <br>қалай арттыруға болады?</span><span class="lp-faq__icon tb-faq__icon" aria-hidden="true"><img src="img/ic-tree.svg" alt="" width="30" height="30"></span>
+            </button>
+          </h3>
+          <div class="lp-faq__a tb-faq__a" id="tb-faq-4" role="region" aria-labelledby="tb-faq-4-btn" hidden>
+            <div class="lp-faq__a-inner tb-faq__a-inner"><p>Көбірек билет – жеңіске жету мүмкіндігі көбірек!</p></div>
+          </div>
+        </div>
+        <div class="lp-faq__item tb-faq__item" data-anim="fade-up">
+          <h3 class="lp-faq__q tb-faq__q">
+            <button class="lp-faq__btn tb-faq__btn" type="button" id="tb-faq-5-btn" aria-expanded="false" aria-controls="tb-faq-5">
+              <span class="tb-faq__text">Билетті қайдан сатып ала аламын?</span><span class="lp-faq__icon tb-faq__icon" aria-hidden="true"><img src="img/ic-tree.svg" alt="" width="30" height="30"></span>
+            </button>
+          </h3>
+          <div class="lp-faq__a tb-faq__a" id="tb-faq-5" role="region" aria-labelledby="tb-faq-5-btn" hidden>
+            <div class="lp-faq__a-inner tb-faq__a-inner">
+              <p>“TeleBingo” лотерея билеттерін <a class="tb-link" href="#">sz.kz</a> сайтынан немесе Satty Zhuldyz-тің кез келген <a class="tb-link" href="#">сату нүктесінен</a> сатып алуға болады.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+</body>
+</html>

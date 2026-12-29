@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Лендинги — портфолио skskyess</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;700;800&display=swap">
+  <style>
+    body { margin: 0; }
+    .pf-page { --ink: #17211c; --soft: #56635c; --line: #cfd8d2; --bg: #eef2ef; --accent: #0b6b45;
+      box-sizing: border-box; min-height: 100vh; padding: 40px 20px 48px; background: var(--bg); color: var(--ink);
+      font: 400 16px/24px Onest, Arial, sans-serif; -webkit-font-smoothing: antialiased; }
+    .pf-page *, .pf-page *::before { box-sizing: border-box; }
+    .pf-page :where(h1, h2, p) { margin: 0; }
+    .pf-wrap { max-width: 1200px; margin: 0 auto; }
+    .pf-head { display: grid; gap: 16px; margin-bottom: 40px; }
+    .pf-head__title { font-size: 44px; line-height: 48px; font-weight: 800; letter-spacing: -1px; }
+    .pf-head__text { max-width: 620px; font-size: 18px; line-height: 28px; color: var(--soft); }
+    .pf-grid { display: grid; gap: 48px; }
+    .pf-card { display: grid; gap: 20px; align-content: start; }
+    .pf-card__shot { position: relative; display: block; padding-bottom: 24px; }
+    .pf-card__desk { display: block; width: 100%; height: auto; border-radius: 10px; }
+    .pf-card__phone { position: absolute; right: 16px; bottom: 0; width: 21%; height: auto; border: 3px solid var(--bg);
+      border-radius: 12px; transition: transform .3s ease; }
+    .pf-card__kind { color: var(--soft); }
+    .pf-card__title { margin: 2px 0 8px; font-size: 26px; line-height: 32px; font-weight: 700; letter-spacing: -.3px; }
+    .pf-card__text { max-width: 560px; }
+    .pf-card__links { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 18px; }
+    .pf-link { padding: 9px 18px; border: 1px solid var(--line); border-radius: 8px; color: var(--ink); font-weight: 500;
+      text-decoration: none; transition: border-color .2s ease, background-color .2s ease; }
+    .pf-link:hover { border-color: var(--ink); }
+    .pf-link--main { border-color: var(--accent); background: var(--accent); color: #fff; }
+    .pf-link--main:hover { border-color: var(--ink); background: var(--ink); }
+    .pf-page a:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; border-radius: 10px; }
+    .pf-foot { margin-top: 56px; padding-top: 20px; border-top: 1px solid var(--line); color: var(--soft); font-size: 14px; line-height: 22px; }
+    @media (hover: hover) { .pf-card__shot:hover .pf-card__phone { transform: translateY(-10px); } }
+    @media (min-width: 800px) {
+      .pf-page { padding: 72px 40px 56px; }
+      .pf-head { margin-bottom: 64px; }
+      .pf-head__title { font-size: 72px; line-height: 76px; letter-spacing: -2px; }
+      .pf-grid { grid-template-columns: 1fr 1fr; gap: 72px 40px; }
+      .pf-card:first-child { grid-column: 1 / -1; grid-template-columns: 1.7fr 1fr; gap: 40px; align-items: center; }
+      .pf-card:first-child .pf-card__title { font-size: 40px; line-height: 46px; }
+    }
+    @media (prefers-reduced-motion: reduce) { .pf-page * { transition: none !important; } }
+  </style>
+</head>
+<body>
+  <main class="pf-page">
+    <div class="pf-wrap">
+      <header class="pf-head">
+        <h1 class="pf-head__title">Лендинги</h1>
+        <p class="pf-head__text">Пять промо-страниц на чистом HTML, CSS и JavaScript. Каждая свёрстана для телефона и компьютера, на русском и казахском.</p>
+      </header>
+      <div class="pf-grid">
+      <article class="pf-card">
+        <a class="pf-card__shot" href="loto-drive/" aria-label="Открыть лендинг «Loto Drive»">
+          <img class="pf-card__desk" src="preview/loto-drive-desktop.jpg" alt="Loto Drive: первый экран на компьютере" width="960" height="600">
+          <img class="pf-card__phone" src="preview/loto-drive-mobile.jpg" alt="Loto Drive: первый экран на телефоне" width="375" height="700">
+        </a>
+        <div class="pf-card__body">
+          <p class="pf-card__kind">Акция-марафон с рейтингом</p>
+          <h2 class="pf-card__title">Loto Drive</h2>
+          <p class="pf-card__text">Первый экран собран из слоёв с анимацией. Таймер до финиша, рейтинг ТОП-10, проверка места по номеру, карта точек продаж.</p>
+          <p class="pf-card__links">
+            <a class="pf-link pf-link--main" href="loto-drive/">Открыть</a>
+            <a class="pf-link" href="loto-drive/kz.html" lang="kk">Қазақша</a>
+            <a class="pf-link" href="https://github.com/skskyess/landings/tree/main/loto-drive">Код</a>
+          </p>
+        </div>
+      </article>
+
+      <article class="pf-card">
+        <a class="pf-card__shot" href="novogodnyaya-estafeta/" aria-label="Открыть лендинг «Новогодняя эстафета»">
+          <img class="pf-card__desk" src="preview/novogodnyaya-estafeta-desktop.jpg" alt="Новогодняя эстафета: первый экран на компьютере" width="960" height="600">
+          <img class="pf-card__phone" src="preview/novogodnyaya-estafeta-mobile.jpg" alt="Новогодняя эстафета: первый экран на телефоне" width="375" height="700">
+        </a>
+        <div class="pf-card__body">
+          <p class="pf-card__kind">Акция из четырёх этапов</p>
+          <h2 class="pf-card__title">Новогодняя эстафета</h2>
+          <p class="pf-card__text">Этапы листаются слайдером, вместе с ними меняются цвет и декор страницы. Рейтинг по каждому этапу, снег на canvas.</p>
+          <p class="pf-card__links">
+            <a class="pf-link pf-link--main" href="novogodnyaya-estafeta/">Открыть</a>
+            <a class="pf-link" href="novogodnyaya-estafeta/kz.html" lang="kk">Қазақша</a>
+            <a class="pf-link" href="https://github.com/skskyess/landings/tree/main/novogodnyaya-estafeta">Код</a>
+          </p>
+        </div>
+      </article>
+
+      <article class="pf-card">
+        <a class="pf-card__shot" href="toybastar/" aria-label="Открыть лендинг «Новогодний Тойбастар»">
+          <img class="pf-card__desk" src="preview/toybastar-desktop.jpg" alt="Новогодний Тойбастар: первый экран на компьютере" width="960" height="600">
+          <img class="pf-card__phone" src="preview/toybastar-mobile.jpg" alt="Новогодний Тойбастар: первый экран на телефоне" width="375" height="700">
+        </a>
+        <div class="pf-card__body">
+          <p class="pf-card__kind">Розыгрыш TeleBingo</p>
+          <h2 class="pf-card__title">Новогодний Тойбастар</h2>
+          <p class="pf-card__text">Мерцающие гирлянды и снегопад, таймер до розыгрыша, проверка регистраций по номеру телефона.</p>
+          <p class="pf-card__links">
+            <a class="pf-link pf-link--main" href="toybastar/">Открыть</a>
+            <a class="pf-link" href="toybastar/kz.html" lang="kk">Қазақша</a>
+            <a class="pf-link" href="https://github.com/skskyess/landings/tree/main/toybastar">Код</a>
+          </p>
+        </div>
+      </article>
+
+      <article class="pf-card">
+        <a class="pf-card__shot" href="marafon-charity/" aria-label="Открыть лендинг «Марафон Charity»">
+          <img class="pf-card__desk" src="preview/marafon-charity-desktop.jpg" alt="Марафон Charity: первый экран на компьютере" width="960" height="600">
+          <img class="pf-card__phone" src="preview/marafon-charity-mobile.jpg" alt="Марафон Charity: первый экран на телефоне" width="375" height="700">
+        </a>
+        <div class="pf-card__body">
+          <p class="pf-card__kind">Благотворительная акция</p>
+          <h2 class="pf-card__title">Марафон Charity</h2>
+          <p class="pf-card__text">Рейтинг участников, проверка места, таблица призов, вопросы и ответы с картой.</p>
+          <p class="pf-card__links">
+            <a class="pf-link pf-link--main" href="marafon-charity/">Открыть</a>
+            <a class="pf-link" href="marafon-charity/kz.html" lang="kk">Қазақша</a>
+            <a class="pf-link" href="https://github.com/skskyess/landings/tree/main/marafon-charity">Код</a>
+          </p>
+        </div>
+      </article>
+
+      <article class="pf-card">
+        <a class="pf-card__shot" href="sz-club/" aria-label="Открыть лендинг «SZ CLUB»">
+          <img class="pf-card__desk" src="preview/sz-club-desktop.jpg" alt="SZ CLUB: первый экран на компьютере" width="960" height="600">
+          <img class="pf-card__phone" src="preview/sz-club-mobile.jpg" alt="SZ CLUB: первый экран на телефоне" width="375" height="700">
+        </a>
+        <div class="pf-card__body">
+          <p class="pf-card__kind">Программа лояльности</p>
+          <h2 class="pf-card__title">SZ CLUB</h2>
+          <p class="pf-card__text">Пять категорий участников, достижения и награды, слайдеры, отдельная вёрстка для планшета.</p>
+          <p class="pf-card__links">
+            <a class="pf-link pf-link--main" href="sz-club/">Открыть</a>
+            <a class="pf-link" href="sz-club/kz.html" lang="kk">Қазақша</a>
+            <a class="pf-link" href="https://github.com/skskyess/landings/tree/main/sz-club">Код</a>
+          </p>
+        </div>
+      </article>
+      </div>
+      <footer class="pf-foot">
+        <p>Это демо-копии: рейтинги, проверка номера и точки на карте работают на вымышленных данных. Логотипы и товарные знаки принадлежат их владельцам.</p>
+      </footer>
+    </div>
+  </main>
+</body>
+</html>

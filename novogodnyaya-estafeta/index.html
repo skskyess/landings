@@ -1,0 +1,549 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <script src="js/demo-api.js"></script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Новогодняя эстафета</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;500;700;800;900&display=swap">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css">
+  <link rel="stylesheet" href="css/style.css">
+
+  <script defer src="js/config.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+  <script defer src="js/main.js"></script>
+
+<style>
+main ol li:nth-child(n + 10) {
+        padding-left: 20px;
+    }
+main ul li{
+padding: 0;}
+main ul li::before{
+display: none;}
+.rating-item__place {
+width: max-content;}
+.check__field{
+    transform: translateY(0);
+    left: 0;
+z-index: 0;}
+
+@media only screen and (max-width: 1024px) {
+    main ol li:nth-child(n + 10) {
+        padding-left: 12px;
+    }
+}
+
+@media (max-width: 1025px) {
+  header.header {
+    background: #fff !important;
+    padding-bottom: 10px;
+  }
+
+  .page {
+    margin-top: 0;
+  }
+}
+</style>
+
+</head>
+<body>
+<main class="relay">
+
+  
+  <section class="hero">
+    <canvas class="hero__snow" aria-hidden="true"></canvas>
+    <h1 class="hero__title"><span>Новогодняя</span> <span>эстафета</span></h1>
+    <div class="hero__art-wrap">
+      <img class="hero__art" src="img/hero.png" alt="" fetchpriority="high">
+
+<div class="hero__fund">
+        <span class="hero__fund-label">Общий призовой фонд:</span>
+        <b class="hero__fund-sum">68&nbsp;250&nbsp;000&nbsp;₸</b>
+      </div>
+
+      <svg class="hero__ribbon" viewBox="0 0 360 118" fill="none" aria-hidden="true">
+        <defs>
+          <linearGradient id="ribbon-grad" x1="-29.3994" y1="90.6426" x2="388.441" y2="22.9104" gradientUnits="userSpaceOnUse">
+            <stop stop-color="#FED402"/>
+            <stop offset="1" stop-color="#FF6200"/>
+          </linearGradient>
+        </defs>
+        <path fill="url(#ribbon-grad)" d="M-58.7977 53.0515C-42.0516 60.5134 -25.3056 67.9752 -8.55946 75.4371C-7.99812 70.7698 -5.51723 64.5528 -2.40139 59.1515C9.37668 38.0294 33.8844 24.5454 62.1857 28.4017C121.303 31.7162 151.084 105.471 215.563 117.402C215.563 117.402 215.563 117.402 215.563 117.402C247.179 120.237 269.018 94.5694 292.066 80.2743C315.142 64.461 342.042 56.8855 368.25 60.4833C376.001 61.4172 383.306 63.0486 390.882 65.2828C392.396 56.411 393.91 47.5392 395.423 38.6674C386.325 38.0721 377.633 38.0614 368.557 38.7408C337.673 40.5763 308.673 54.2729 286.662 72.8926C264.516 90.2719 244.413 115.19 216.011 112.473C216.011 112.473 216.011 112.473 216.011 112.473C154.756 101.828 135.206 25.879 67.4903 5.62379C34.9624 -6.52432 -8.89849 1.04065 -37.7215 27.9993C-45.5133 35.0149 -52.5736 42.682 -58.7977 53.0515Z"/>
+      </svg>
+    </div>
+    <div class="hero__actions">
+      <a class="btn" href="#stages">Подробнее</a>
+      <a class="link link--download link--caps" href="#">Условия проведения</a>
+    </div>
+  </section>
+
+  
+  <div class="road" aria-hidden="true">
+    <div class="road__track" data-road>
+      <img class="road__img" alt="" draggable="false">
+
+      
+      <div class="road-date" style="left: 8.5%; top: 11%;">
+        <b>2</b><span>ноября</span>
+      </div>
+      <div class="road-date" style="left: 91.5%; top: 12%;">
+        <b>8</b><span>января</span>
+      </div>
+    </div>
+
+    <div class="swiper road__swiper">
+      <div class="swiper-wrapper" data-road-slides></div>
+    </div>
+  </div>
+
+  
+  <section class="stages-section" id="stages">
+    <div class="stage-head">
+      <div class="pill pill--stage" data-stage-pill>
+        <span>Этап&nbsp;№&nbsp;<span data-stage-num>1</span></span>
+        
+        <span class="pill__badge" data-stage-status data-soon="На старте" data-active="В разгаре!" data-finished="Финиш"></span>
+      </div>
+    </div>
+
+    <div class="stages">
+      <div class="swiper stages__swiper">
+        <div class="swiper-wrapper">
+
+          
+          <div class="swiper-slide" data-stage="0">
+            <article class="stage" aria-label="Этап 1: лотерея 777">
+              <div class="stage__logo"><img src="img/logo-777.png" alt="Лотерея 777"></div>
+              <span class="stage__decor stage__decor--top"></span>
+              <div class="stage__body">
+                <h3 class="stage__title">Войдите в ТОП 15 и заберите приз!</h3>
+                <p><b>Со 2 ноября 10:00 по 18 ноября 23:59</b> покупайте билеты лотереи <b>777</b> онлайн или в&nbsp;точках продаж, получайте баллы за&nbsp;каждые <b>100&nbsp;₸</b> покупки.<br>Чем больше баллов, тем выше позиция в&nbsp;рейтинге.</p>
+                <p class="stage__note"><b>При покупке билетов в точке продаж обязательно сообщите свой номер телефона продавцу-консультанту.</b></p>
+                <p class="stage__fund">Призовой фонд: <span>10&nbsp;250&nbsp;000&nbsp;₸</span></p>
+                <ul class="stage__links">
+                  <li><a class="link link--doc" data-list href="#">Список участников</a></li>
+                  <li><a class="link link--doc" data-winners href="#">Победители</a></li>
+                </ul>
+                <a class="btn" data-cta href="#">Участвовать</a>
+              </div>
+            </article>
+          </div>
+
+          
+          <div class="swiper-slide" data-stage="1">
+            <article class="stage" aria-label="Этап 2: лотерея 5/36">
+              <div class="stage__logo"><img src="img/logo-536.png" alt="Лотерея 5/36"></div>
+              <span class="stage__decor stage__decor--top"></span>
+              <div class="stage__body">
+                <h3 class="stage__title">Войдите в ТОП 15 и заберите приз!</h3>
+                <p><b>С 19 ноября 10:00 по 5 декабря 23:59</b> покупайте билеты лотереи <b>5/36</b> онлайн или в&nbsp;точках продаж, получайте баллы за&nbsp;каждые <b>100&nbsp;₸</b> покупки.<br>Чем больше баллов, тем выше позиция в&nbsp;рейтинге.</p>
+                <p class="stage__note"><b>При покупке билетов в точке продаж обязательно сообщите свой номер телефона продавцу-консультанту.</b></p>
+                <p class="stage__fund">Призовой фонд: <span>15&nbsp;000&nbsp;000&nbsp;₸</span></p>
+                <ul class="stage__links">
+                  <li><a class="link link--doc" data-list href="#">Список участников</a></li>
+                  <li><a class="link link--doc" data-winners href="#">Победители</a></li>
+                </ul>
+                <a class="btn" data-cta href="#">Участвовать</a>
+              </div>
+            </article>
+          </div>
+
+          
+          <div class="swiper-slide" data-stage="2">
+            <article class="stage" aria-label="Этап 3: лотерея Loto 6/49">
+              <div class="stage__logo"><img src="img/logo-649.png" alt="Лотерея Loto 6/49"></div>
+              <span class="stage__decor stage__decor--top"></span>
+              <div class="stage__body">
+                <h3 class="stage__title">Войдите в ТОП 15 и заберите приз!</h3>
+                <p><b>С 6 декабря 10:00 по 22 декабря 23:59</b> покупайте билеты лотереи <b>Loto 6/49</b> онлайн или в&nbsp;точках продаж, получайте баллы за&nbsp;каждые <b>100&nbsp;₸</b> покупки.<br>Чем больше баллов, тем выше позиция в&nbsp;рейтинге.</p>
+                <p class="stage__note"><b>При покупке билетов в точке продаж обязательно сообщите свой номер телефона продавцу-консультанту.</b></p>
+                <p class="stage__fund">Призовой фонд: <span>19&nbsp;750&nbsp;000&nbsp;₸</span></p>
+                <ul class="stage__links">
+                  <li><a class="link link--doc" data-list href="#">Список участников</a></li>
+                  <li><a class="link link--doc" data-winners href="#">Победители</a></li>
+                </ul>
+                <a class="btn" data-cta href="#">Участвовать</a>
+              </div>
+            </article>
+          </div>
+
+          
+          <div class="swiper-slide" data-stage="3">
+            <article class="stage" aria-label="Этап 4: лотерея 4/20">
+              <div class="stage__logo"><img src="img/logo-420.png" alt="Лотерея 4/20"></div>
+              <span class="stage__decor stage__decor--top"></span>
+              <div class="stage__body">
+                <h3 class="stage__title">Войдите в ТОП 15 и заберите приз!</h3>
+                <p><b>С 23 декабря 10:00 по 8 января 23:59</b> покупайте билеты лотереи <b>4/20</b> онлайн или в&nbsp;точках продаж, получайте баллы за&nbsp;каждые <b>100&nbsp;₸</b> покупки.<br>Чем больше баллов, тем выше позиция в&nbsp;рейтинге.</p>
+                <p class="stage__note"><b>При покупке билетов в точке продаж обязательно сообщите свой номер телефона продавцу-консультанту.</b></p>
+                <p class="stage__fund">Призовой фонд: <span>23&nbsp;250&nbsp;000&nbsp;₸</span></p>
+                <ul class="stage__links">
+                  <li><a class="link link--doc" data-list href="#">Список участников</a></li>
+                  <li><a class="link link--doc" data-winners href="#">Победители</a></li>
+                </ul>
+                <a class="btn" data-cta href="#">Участвовать</a>  
+              </div>
+            </article>
+          </div>
+
+        </div>
+      </div>
+      <button class="stages__nav stages__nav--prev" type="button" aria-label="Предыдущий этап">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5m6-6-6 6 6 6"/></svg>
+      </button>
+      <button class="stages__nav stages__nav--next" type="button" aria-label="Следующий этап">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14m-6-6 6 6-6 6"/></svg>
+      </button>
+      <div class="stages__dots" data-bullet="Этап {{index}}"></div>
+    </div>
+    <span class="stages__decor" aria-hidden="true"></span>
+  </section>
+
+  
+  <section class="block" data-rating hidden>
+    <h2 class="section-title">Рейтинг</h2>
+    <div class="rating" id="rating-list" aria-live="polite"
+         data-empty="Рейтинг появится после первых покупок."
+         data-error="Не удалось загрузить рейтинг. Попробуйте позже."></div>
+    <div class="block__footer">
+      <a class="link link--download link--caps" data-rating-download href="#">Скачать весь список</a>
+      <p class="note">Рейтинг обновляется 3 раза в сутки.<br>1 балл рейтинга = 100 тенге покупок</p>
+    </div>
+  </section>
+
+  <template id="rating-item">
+    <div class="card rating-item">
+      <div class="rating-item__place" data-f="position"></div>
+      <div class="rating-item__grid">
+        <span class="rating-item__label">Player ID</span>
+        <span class="rating-item__label">Телефон</span>
+        <span class="rating-item__label">Баллы</span>
+        <span class="rating-item__value" data-f="id"></span>
+        <span class="rating-item__value" data-f="maskedPhone"></span>
+        <span class="rating-item__value" data-f="totalAmount"></span>
+      </div>
+    </div>
+  </template>
+
+  
+  <section class="block" data-check hidden>
+    <h2 class="section-title">Проверка</h2>
+    <div class="card check">
+      <h3>Как узнать своё место в рейтинге?</h3>
+      <p>Введите номер телефона и узнайте свой Player ID, позицию в рейтинге и количество баллов.</p>
+
+      <form class="check__form" id="check-form" novalidate>
+        <label class="check__field">
+          <span class="visually-hidden">Номер телефона</span>
+          <span class="check__prefix">+7</span>
+          <input class="check__input" id="check-phone" type="tel" inputmode="numeric" autocomplete="tel-national" placeholder="777 777 77 77">
+        </label>
+        <button class="btn" type="submit" disabled>Узнать</button>
+      </form>
+
+      <ul class="check__result" data-check-result hidden>
+        <li>Ваш Player ID: <b data-r="id"></b></li>
+        <li>Позиция в рейтинге: <b data-r="position"></b></li>
+        <li>Количество баллов: <b data-r="totalAmount"></b></li>
+      </ul>
+      <p class="check__msg" data-check-msg aria-live="polite"
+         data-soon="Этот этап ещё не начался."
+         data-checking="Идёт проверка…"
+         data-not-found="Пользователь с таким номером не найден в рейтинге этапа."
+         data-fail="Не удалось получить данные. Попробуйте позже."></p>
+    </div>
+  </section>
+
+  
+  <section class="block">
+    <h2 class="section-title">Призы</h2>
+    
+
+    
+    <div class="prizes" data-stage="0" hidden>
+      <p class="prizes__lead">Призовой фонд <b>10&nbsp;250&nbsp;000&nbsp;₸</b><br>будет распределён между<br>ТОП&nbsp;15 участниками</p>
+      <ol class="prizes__list">
+        <li><span>1 место</span><b>1&nbsp;500&nbsp;000&nbsp;₸</b></li>
+        <li><span>2 место</span><b>1&nbsp;200&nbsp;000&nbsp;₸</b></li>
+        <li><span>3 место</span><b>1&nbsp;100&nbsp;000&nbsp;₸</b></li>
+        <li><span>4 место</span><b>1&nbsp;000&nbsp;000&nbsp;₸</b></li>
+        <li><span>5 место</span><b>900&nbsp;000&nbsp;₸</b></li>
+        <li><span>6 место</span><b>800&nbsp;000&nbsp;₸</b></li>
+        <li><span>7 место</span><b>700&nbsp;000&nbsp;₸</b></li>
+        <li><span>8 место</span><b>600&nbsp;000&nbsp;₸</b></li>
+        <li><span>9 место</span><b>500&nbsp;000&nbsp;₸</b></li>
+        <li><span>10 место</span><b>450&nbsp;000&nbsp;₸</b></li>
+        <li><span>11 место</span><b>400&nbsp;000&nbsp;₸</b></li>
+        <li><span>12 место</span><b>350&nbsp;000&nbsp;₸</b></li>
+        <li><span>13 место</span><b>300&nbsp;000&nbsp;₸</b></li>
+        <li><span>14 место</span><b>250&nbsp;000&nbsp;₸</b></li>
+        <li><span>15 место</span><b>200&nbsp;000&nbsp;₸</b></li>
+      </ol>
+      <a class="btn" data-cta href="#">Участвовать</a>
+    </div>
+
+    
+    <div class="prizes" data-stage="1" hidden>
+      <p class="prizes__lead">Призовой фонд <b>15&nbsp;000&nbsp;000&nbsp;₸</b><br>будет распределён между<br>ТОП&nbsp;15 участниками</p>
+      <ol class="prizes__list">
+        <li><span>1 место</span><b>3&nbsp;500&nbsp;000&nbsp;₸</b></li>
+        <li><span>2 место</span><b>2&nbsp;500&nbsp;000&nbsp;₸</b></li>
+        <li><span>3 место</span><b>1&nbsp;800&nbsp;000&nbsp;₸</b></li>
+        <li><span>4 место</span><b>1&nbsp;400&nbsp;000&nbsp;₸</b></li>
+        <li><span>5 место</span><b>1&nbsp;100&nbsp;000&nbsp;₸</b></li>
+        <li><span>6 место</span><b>900&nbsp;000&nbsp;₸</b></li>
+        <li><span>7 место</span><b>750&nbsp;000&nbsp;₸</b></li>
+        <li><span>8 место</span><b>650&nbsp;000&nbsp;₸</b></li>
+        <li><span>9 место</span><b>550&nbsp;000&nbsp;₸</b></li>
+        <li><span>10 место</span><b>450&nbsp;000&nbsp;₸</b></li>
+        <li><span>11 место</span><b>380&nbsp;000&nbsp;₸</b></li>
+        <li><span>12 место</span><b>320&nbsp;000&nbsp;₸</b></li>
+        <li><span>13 место</span><b>270&nbsp;000&nbsp;₸</b></li>
+        <li><span>14 место</span><b>230&nbsp;000&nbsp;₸</b></li>
+        <li><span>15 место</span><b>200&nbsp;000&nbsp;₸</b></li>
+      </ol>
+      <a class="btn" data-cta href="#">Участвовать</a>
+    </div>
+
+    
+    <div class="prizes" data-stage="2" hidden>
+      <p class="prizes__lead">Призовой фонд <b>19&nbsp;750&nbsp;000&nbsp;₸</b><br>будет распределён между<br>ТОП&nbsp;15 участниками</p>
+      <ol class="prizes__list">
+        <li><span>1 место</span><b>4&nbsp;500&nbsp;000&nbsp;₸</b></li>
+        <li><span>2 место</span><b>3&nbsp;500&nbsp;000&nbsp;₸</b></li>
+        <li><span>3 место</span><b>2&nbsp;500&nbsp;000&nbsp;₸</b></li>
+        <li><span>4 место</span><b>2&nbsp;000&nbsp;000&nbsp;₸</b></li>
+        <li><span>5 место</span><b>1&nbsp;500&nbsp;000&nbsp;₸</b></li>
+        <li><span>6 место</span><b>1&nbsp;000&nbsp;000&nbsp;₸</b></li>
+        <li><span>7 место</span><b>900&nbsp;000&nbsp;₸</b></li>
+        <li><span>8 место</span><b>800&nbsp;000&nbsp;₸</b></li>
+        <li><span>9 место</span><b>700&nbsp;000&nbsp;₸</b></li>
+        <li><span>10 место</span><b>600&nbsp;000&nbsp;₸</b></li>
+        <li><span>11 место</span><b>500&nbsp;000&nbsp;₸</b></li>
+        <li><span>12 место</span><b>400&nbsp;000&nbsp;₸</b></li>
+        <li><span>13 место</span><b>350&nbsp;000&nbsp;₸</b></li>
+        <li><span>14 место</span><b>300&nbsp;000&nbsp;₸</b></li>
+        <li><span>15 место</span><b>200&nbsp;000&nbsp;₸</b></li>
+      </ol>
+      <a class="btn" data-cta href="#">Участвовать</a>
+    </div>
+
+    
+    <div class="prizes" data-stage="3" hidden>
+      <p class="prizes__lead">Призовой фонд <b>23&nbsp;250&nbsp;000&nbsp;₸</b><br>будет распределён между<br>ТОП&nbsp;15 участниками</p>
+      <ol class="prizes__list">
+        <li><span>1 место</span><b>5&nbsp;500&nbsp;000&nbsp;₸</b></li>
+        <li><span>2 место</span><b>4&nbsp;000&nbsp;000&nbsp;₸</b></li>
+        <li><span>3 место</span><b>3&nbsp;000&nbsp;000&nbsp;₸</b></li>
+        <li><span>4 место</span><b>2&nbsp;000&nbsp;000&nbsp;₸</b></li>
+        <li><span>5 место</span><b>1&nbsp;700&nbsp;000&nbsp;₸</b></li>
+        <li><span>6 место</span><b>1&nbsp;400&nbsp;000&nbsp;₸</b></li>
+        <li><span>7 место</span><b>1&nbsp;100&nbsp;000&nbsp;₸</b></li>
+        <li><span>8 место</span><b>900&nbsp;000&nbsp;₸</b></li>
+        <li><span>9 место</span><b>800&nbsp;000&nbsp;₸</b></li>
+        <li><span>10 место</span><b>700&nbsp;000&nbsp;₸</b></li>
+        <li><span>11 место</span><b>600&nbsp;000&nbsp;₸</b></li>
+        <li><span>12 место</span><b>500&nbsp;000&nbsp;₸</b></li>
+        <li><span>13 место</span><b>400&nbsp;000&nbsp;₸</b></li>
+        <li><span>14 место</span><b>350&nbsp;000&nbsp;₸</b></li>
+        <li><span>15 место</span><b>300&nbsp;000&nbsp;₸</b></li>
+      </ol>
+      <a class="btn" data-cta href="#">Участвовать</a>  
+    </div>
+  </section>
+
+  <p class="footnote">
+    Акция «Новогодняя эстафета» проводится в&nbsp;период с 2&nbsp;ноября 2026 по 8&nbsp;января 2027 года.<br>
+    В акции участвуют лотереи: «777», «5/36», «Loto 6/49» и «4/20».
+  </p>
+
+  
+  <section class="block faq">
+    <h2 class="section-title">FAQ</h2>
+    <div class="faq__list">
+
+      <div class="faq__item" data-map>
+        <h3 class="faq__q"><button class="faq__btn" type="button" aria-expanded="false">Где купить лотерейные билеты?<span class="faq__icon"></span></button></h3>
+        <div class="faq__panel"><div class="faq__inner"><div class="faq__content">
+          <p>Лотерейные билеты АО&nbsp;«Сәтті&nbsp;Жұлдыз» можно приобрести на сайте <a href="#">sz.kz</a>, в мобильном приложении и в&nbsp;торговых точках, указанных на&nbsp;карте.</p>
+          <div class="signs">
+            <div class="signs__item">
+              <img src="img/sales-points1.svg" alt="">
+              <div><b>Группа точек</b></div>
+            </div>
+            <div class="signs__item">
+              <img src="img/sales-points2.svg" alt="">
+              <div><b>Флагманская точка</b><small>Продажа лотерей и выплата выигрышей до&nbsp;100&nbsp;000&nbsp;тенге.</small></div>
+            </div>
+            <div class="signs__item">
+              <img src="img/sales-points3.svg" alt="">
+              <div><b>Точка продаж лотерей</b><small>Продажа лотерей и выплата выигрышей до&nbsp;23&nbsp;592&nbsp;тенге.</small></div>
+            </div>
+          </div>
+          <div class="map" id="map"></div>
+        </div></div></div>
+      </div>
+
+      <div class="faq__item">
+        <h3 class="faq__q"><button class="faq__btn" type="button" aria-expanded="false">Об акции<span class="faq__icon"></span></button></h3>
+        <div class="faq__panel"><div class="faq__inner"><div class="faq__content">
+          <h4>Кто организатор акции «Новогодняя эстафета»?</h4>
+          <p>АО «Сәтті Жұлдыз». Адрес: г.&nbsp;Алматы, Медеуский район, улица Жибек Жолы, дом&nbsp;50, корпус&nbsp;2.</p>
+          <h4>Кто может принять участие в акции?</h4>
+          <p>Совершеннолетние физические лица, прошедшие регистрацию в базе Player ID (уникальный идентификатор участника акции) в любой точке продаж лотерейных билетов, и зарегистрированные пользователи лотерейной платформы <a href="#">sz.kz</a>.</p>
+          <h4>В какие сроки проводится акция?</h4>
+          <p>«Новогодняя эстафета» проводится с 02.11.2026 (10:00) по 08.01.2027 (23:59).</p>
+          <h4>Как принять участие в акции?</h4>
+          <p>Ознакомиться с условиями акции. Пройти регистрацию в базе Player ID в любой точке продаж лотерейных билетов либо зарегистрироваться на сайте sz.kz (для онлайн-участников).</p>
+          <p>Перед покупкой бумажных лотерейных билетов назвать продавцу-консультанту свой номер мобильного телефона, зарегистрированный в базе Player ID.</p>
+          <p>Покупать билеты тиражных лотерей:</p>
+          <ul>
+            <li>777 — с 02.11.2026 (10:00) по 18.11.2026 (23:59)</li>
+            <li>5/36 — с 19.11.2026 (10:00) по 05.12.2026 (23:59)</li>
+            <li>Loto 6/49 — с 06.12.2026 (10:00) по 22.12.2026 (23:59)</li>
+            <li>4/20 — с 23.12.2026 (10:00) по 08.01.2027 (23:59)</li>
+          </ul>
+          
+          <p>и следить за рейтингом на странице <a href="#">sz.kz/nr-2</a>.</p>
+        </div></div></div>
+      </div>
+
+      <div class="faq__item">
+        <h3 class="faq__q"><button class="faq__btn" type="button" aria-expanded="false">Участникам акции<span class="faq__icon"></span></button></h3>
+        <div class="faq__panel"><div class="faq__inner"><div class="faq__content">
+          <h4>Что такое баллы рейтинга?</h4>
+          <p>Баллы рейтинга — награда за покупку лотерей «777», «5/36», «Loto 6/49» и «4/20» в период проведения акции.</p>
+          <h4>Что такое рейтинг?</h4>
+          <p>«Рейтинг» — числовой показатель участника акции, который обновляется 3 раза в день.</p>
+          <h4>Как считается рейтинг?</h4>
+          <p>1 балл рейтинга = 100 тенге.</p>
+        </div></div></div>
+      </div>
+
+      <div class="faq__item">
+        <h3 class="faq__q"><button class="faq__btn" type="button" aria-expanded="false">Призовой фонд акции<span class="faq__icon"></span></button></h3>
+        <div class="faq__panel"><div class="faq__inner"><div class="faq__content">
+          
+<p>Общий призовой фонд акции — 68&nbsp;250&nbsp;000&nbsp;тенге.</p>
+
+          <h4>Этап №1 (777) с 2 по 18&nbsp;ноября — 10&nbsp;250&nbsp;000&nbsp;тенге:</h4>
+          <ul>
+            <li>1 место — 1&nbsp;500&nbsp;000&nbsp;тенге</li>
+            <li>2 место — 1&nbsp;200&nbsp;000&nbsp;тенге</li>
+            <li>3 место — 1&nbsp;100&nbsp;000&nbsp;тенге</li>
+            <li>4 место — 1&nbsp;000&nbsp;000&nbsp;тенге</li>
+            <li>5 место — 900&nbsp;000&nbsp;тенге</li>
+            <li>6 место — 800&nbsp;000&nbsp;тенге</li>
+            <li>7 место — 700&nbsp;000&nbsp;тенге</li>
+            <li>8 место — 600&nbsp;000&nbsp;тенге</li>
+            <li>9 место — 500&nbsp;000&nbsp;тенге</li>
+            <li>10 место — 450&nbsp;000&nbsp;тенге</li>
+            <li>11 место — 400&nbsp;000&nbsp;тенге</li>
+            <li>12 место — 350&nbsp;000&nbsp;тенге</li>
+            <li>13 место — 300&nbsp;000&nbsp;тенге</li>
+            <li>14 место — 250&nbsp;000&nbsp;тенге</li>
+            <li>15 место — 200&nbsp;000&nbsp;тенге</li>
+          </ul>
+
+          <h4>Этап №2 (5/36) с 19&nbsp;ноября по 5&nbsp;декабря — 15&nbsp;000&nbsp;000&nbsp;тенге:</h4>
+          <ul>
+            <li>1 место — 3&nbsp;500&nbsp;000&nbsp;тенге</li>
+            <li>2 место — 2&nbsp;500&nbsp;000&nbsp;тенге</li>
+            <li>3 место — 1&nbsp;800&nbsp;000&nbsp;тенге</li>
+            <li>4 место — 1&nbsp;400&nbsp;000&nbsp;тенге</li>
+            <li>5 место — 1&nbsp;100&nbsp;000&nbsp;тенге</li>
+            <li>6 место — 900&nbsp;000&nbsp;тенге</li>
+            <li>7 место — 750&nbsp;000&nbsp;тенге</li>
+            <li>8 место — 650&nbsp;000&nbsp;тенге</li>
+            <li>9 место — 550&nbsp;000&nbsp;тенге</li>
+            <li>10 место — 450&nbsp;000&nbsp;тенге</li>
+            <li>11 место — 380&nbsp;000&nbsp;тенге</li>
+            <li>12 место — 320&nbsp;000&nbsp;тенге</li>
+            <li>13 место — 270&nbsp;000&nbsp;тенге</li>
+            <li>14 место — 230&nbsp;000&nbsp;тенге</li>
+            <li>15 место — 200&nbsp;000&nbsp;тенге</li>
+          </ul>
+
+          <h4>Этап №3 (Loto 6/49) с 6 по 22&nbsp;декабря — 19&nbsp;750&nbsp;000&nbsp;тенге:</h4>
+          <ul>
+            <li>1 место — 4&nbsp;500&nbsp;000&nbsp;тенге</li>
+            <li>2 место — 3&nbsp;500&nbsp;000&nbsp;тенге</li>
+            <li>3 место — 2&nbsp;500&nbsp;000&nbsp;тенге</li>
+            <li>4 место — 2&nbsp;000&nbsp;000&nbsp;тенге</li>
+            <li>5 место — 1&nbsp;500&nbsp;000&nbsp;тенге</li>
+            <li>6 место — 1&nbsp;000&nbsp;000&nbsp;тенге</li>
+            <li>7 место — 900&nbsp;000&nbsp;тенге</li>
+            <li>8 место — 800&nbsp;000&nbsp;тенге</li>
+            <li>9 место — 700&nbsp;000&nbsp;тенге</li>
+            <li>10 место — 600&nbsp;000&nbsp;тенге</li>
+            <li>11 место — 500&nbsp;000&nbsp;тенге</li>
+            <li>12 место — 400&nbsp;000&nbsp;тенге</li>
+            <li>13 место — 350&nbsp;000&nbsp;тенге</li>
+            <li>14 место — 300&nbsp;000&nbsp;тенге</li>
+            <li>15 место — 200&nbsp;000&nbsp;тенге</li>
+          </ul>
+
+          <h4>Этап №4 (4/20) с 23&nbsp;декабря по 8&nbsp;января — 23&nbsp;250&nbsp;000&nbsp;тенге:</h4>
+          <ul>
+            <li>1 место — 5&nbsp;500&nbsp;000&nbsp;тенге</li>
+            <li>2 место — 4&nbsp;000&nbsp;000&nbsp;тенге</li>
+            <li>3 место — 3&nbsp;000&nbsp;000&nbsp;тенге</li>
+            <li>4 место — 2&nbsp;000&nbsp;000&nbsp;тенге</li>
+            <li>5 место — 1&nbsp;700&nbsp;000&nbsp;тенге</li>
+            <li>6 место — 1&nbsp;400&nbsp;000&nbsp;тенге</li>
+            <li>7 место — 1&nbsp;100&nbsp;000&nbsp;тенге</li>
+            <li>8 место — 900&nbsp;000&nbsp;тенге</li>
+            <li>9 место — 800&nbsp;000&nbsp;тенге</li>
+            <li>10 место — 700&nbsp;000&nbsp;тенге</li>
+            <li>11 место — 600&nbsp;000&nbsp;тенге</li>
+            <li>12 место — 500&nbsp;000&nbsp;тенге</li>
+            <li>13 место — 400&nbsp;000&nbsp;тенге</li>
+            <li>14 место — 350&nbsp;000&nbsp;тенге</li>
+            <li>15 место — 300&nbsp;000&nbsp;тенге</li>
+          </ul>
+        </div></div></div>
+
+      </div>
+
+      <div class="faq__item">
+        <h3 class="faq__q"><button class="faq__btn" type="button" aria-expanded="false">Победители акции<span class="faq__icon"></span></button></h3>
+        <div class="faq__panel"><div class="faq__inner"><div class="faq__content">
+          <h4>Как определяются победители акции?</h4>
+          <p>Победители каждого этапа определяются на основании общего рейтинга, сформированного по итогам набранного количества баллов за период проведения этапа.</p>
+          <h4>Где и когда можно ознакомиться со списком победителей?</h4>
+          <p>15 января 2027 года на сайте <a href="#">sz.kz</a> будет опубликован список победителей каждого из четырёх этапов акции — с маскированным номером телефона (например: 7&nbsp;701&nbsp;9**&nbsp;*383), позицией в рейтинге, датой и временем последнего начисления баллов. Итоги также будут доступны на промо-странице акции <a href="#">sz.kz/nr-2</a>.</p>
+          
+          <p>Претензии по начислению баллов и итоговой позиции принимаются до объявления официальных итогов, не позднее 14 января, через контакт-центр: <a href="tel:+70000000000">0&nbsp;000&nbsp;000&nbsp;00&nbsp;00</a>.</p>
+        </div></div></div>
+      </div>
+
+      <div class="faq__item">
+        <h3 class="faq__q"><button class="faq__btn" type="button" aria-expanded="false">О награждении победителей<span class="faq__icon"></span></button></h3>
+        <div class="faq__panel"><div class="faq__inner"><div class="faq__content">
+          
+          <p>Победители могут оформить и получить приз в ближайшем офисе Организатора до 15 февраля. После этой даты выигрыш считается невостребованным и не может быть выдан.</p>
+          <p>Для оформления выигрыша необходимо предъявить:</p>
+          <ul>
+            <li>удостоверение личности;</li>
+            <li>проверочный СМС-код, который придёт на номер, указанный при регистрации;</li>
+            <li>справку о наличии банковского счёта (IBAN).</li>
+          </ul>
+          <h4>Нужно ли платить налог с денежного приза?</h4>
+          <p>Согласно налоговому законодательству РК, выигрыши свыше 6-кратного размера МРП облагаются индивидуальным подоходным налогом у источника выплаты: сумма налога удерживается из выигрыша. Размер ИПН:</p>
+          <ul>
+            <li>10% — для резидентов Республики Казахстан;</li>
+            <li>20% — для нерезидентов Республики Казахстан.</li>
+          </ul>
+        </div></div></div>
+      </div>
+
+    </div>
+  </section>
+
+  <div class="finale" aria-hidden="true"></div>
+
+</body>
+</html>

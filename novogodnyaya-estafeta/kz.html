@@ -1,0 +1,468 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+    <script src="js/demo-api.js"></script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Жаңа жылдық эстафета</title>
+  <meta name="description" content="Лотерея билеттерін сатып алып, ұпай жинаңыз және «Жаңа жылдық эстафетаның» әр кезеңінде ТОП 10-ға кіріңіз.">
+  <meta name="theme-color" content="#3C8D5B">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Dela+Gothic+One&family=Nunito:wght@400;500;700;800;900&display=swap">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css">
+  <link rel="stylesheet" href="css/style.css">
+
+  
+  <script defer src="js/config.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+  <script defer src="js/main.js"></script>
+</head>
+<body>
+<main class="relay">
+
+  
+  <section class="hero">
+    <canvas class="hero__snow" aria-hidden="true"></canvas>
+    <h1 class="hero__title"><span>Жаңа жылдық</span> <span>эстафета</span></h1>
+    <div class="hero__art-wrap">
+      <img class="hero__art" src="img/hero.png" alt="" fetchpriority="high">
+
+      <svg class="hero__ribbon" viewBox="0 0 360 118" fill="none" aria-hidden="true">
+        <defs>
+          <linearGradient id="ribbon-grad" x1="-29.3994" y1="90.6426" x2="388.441" y2="22.9104" gradientUnits="userSpaceOnUse">
+            <stop stop-color="#FED402"/>
+            <stop offset="1" stop-color="#FF6200"/>
+          </linearGradient>
+        </defs>
+        <path fill="url(#ribbon-grad)" d="M-58.7977 53.0515C-42.0516 60.5134 -25.3056 67.9752 -8.55946 75.4371C-7.99812 70.7698 -5.51723 64.5528 -2.40139 59.1515C9.37668 38.0294 33.8844 24.5454 62.1857 28.4017C121.303 31.7162 151.084 105.471 215.563 117.402C215.563 117.402 215.563 117.402 215.563 117.402C247.179 120.237 269.018 94.5694 292.066 80.2743C315.142 64.461 342.042 56.8855 368.25 60.4833C376.001 61.4172 383.306 63.0486 390.882 65.2828C392.396 56.411 393.91 47.5392 395.423 38.6674C386.325 38.0721 377.633 38.0614 368.557 38.7408C337.673 40.5763 308.673 54.2729 286.662 72.8926C264.516 90.2719 244.413 115.19 216.011 112.473C216.011 112.473 216.011 112.473 216.011 112.473C154.756 101.828 135.206 25.879 67.4903 5.62379C34.9624 -6.52432 -8.89849 1.04065 -37.7215 27.9993C-45.5133 35.0149 -52.5736 42.682 -58.7977 53.0515Z"/>
+      </svg>
+    </div>
+    <div class="hero__actions">
+      <a class="btn" href="#stages">Толығырақ</a>
+      
+      <a class="link link--download link--caps" href="#">Өткізу шарттары</a>
+    </div>
+  </section>
+
+  
+  <div class="road" aria-hidden="true">
+    <div class="road__track" data-road>
+      <img class="road__img" alt="" draggable="false">
+
+      
+      <div class="road-date" style="left: 8.5%; top: 11%;">
+        <b>2</b><span>қараша</span>
+      </div>
+      <div class="road-date" style="left: 91.5%; top: 12%;">
+        <b>8</b><span>қаңтар</span>
+      </div>
+    </div>
+
+    <div class="swiper road__swiper">
+      <div class="swiper-wrapper" data-road-slides></div>
+    </div>
+  </div>
+
+  
+  <section class="stages-section" id="stages">
+    <div class="stage-head">
+      <div class="pill pill--stage" data-stage-pill>
+        <span>Кезең&nbsp;№&nbsp;<span data-stage-num>1</span></span>
+        
+        <span class="pill__badge" data-stage-status data-soon="Келесі" data-active="Қызуда!" data-finished="Мәре"></span>
+      </div>
+    </div>
+
+    <div class="stages">
+      <div class="swiper stages__swiper">
+        <div class="swiper-wrapper">
+
+          
+          <div class="swiper-slide" data-stage="0">
+            <article class="stage" aria-label="1-кезең: 777 лотереясы">
+              <div class="stage__logo"><img src="img/logo-777.png" alt="777 лотереясы"></div>
+              <span class="stage__decor stage__decor--top"></span>
+              <span class="stage__decor stage__decor--bottom"></span>
+              <div class="stage__body">
+                <h3 class="stage__title">Үздік 10-ға кіріп, жүлдені алыңыз!</h3>
+                <p><b>2–18 қараша аралығында</b> <b>777</b> лотереясының билеттерін онлайн немесе сату нүктелерінен сатып алып, әрбір <b>100&nbsp;₸</b> сатып алу үшін ұпай жинаңыз.<br>Ұпай неғұрлым көп болса, рейтингтегі орныңыз соғұрлым жоғары болады.</p>
+                <p class="stage__note"><b>Сату нүктесінде билет сатып алғанда сатушы-кеңесшіге телефон нөміріңізді міндетті түрде айтыңыз.</b></p>
+                <p class="stage__fund">Жүлде қоры: <span>5&nbsp;900&nbsp;000&nbsp;₸</span></p>
+                <ul class="stage__links">
+                  <li><a class="link link--doc" data-list href="#">Қатысушылар тізімі</a></li>
+                  <li><a class="link link--doc" data-winners href="#">Жеңімпаздар</a></li>
+                </ul>
+                <a class="btn" data-cta href="#">Қатысу</a>
+              </div>
+            </article>
+          </div>
+
+          
+          <div class="swiper-slide" data-stage="1">
+            <article class="stage" aria-label="2-кезең: 5/36 лотереясы">
+              <div class="stage__logo"><img src="img/logo-536.png" alt="5/36 лотереясы"></div>
+              <span class="stage__decor stage__decor--top"></span>
+              <span class="stage__decor stage__decor--bottom"></span>
+              <div class="stage__body">
+                <h3 class="stage__title">Үздік 10-ға кіріп, жүлдені алыңыз!</h3>
+                <p><b>19 қараша – 5 желтоқсан аралығында</b> <b>5/36</b> лотереясының билеттерін онлайн немесе сату нүктелерінен сатып алып, әрбір <b>100&nbsp;₸</b> сатып алу үшін ұпай жинаңыз.<br>Ұпай неғұрлым көп болса, рейтингтегі орныңыз соғұрлым жоғары болады.</p>
+                <p class="stage__note"><b>Сату нүктесінде билет сатып алғанда сатушы-кеңесшіге телефон нөміріңізді міндетті түрде айтыңыз.</b></p>
+                <p class="stage__fund">Жүлде қоры: <span>9&nbsp;500&nbsp;000&nbsp;₸</span></p>
+                <ul class="stage__links">
+                  <li><a class="link link--doc" data-list href="#">Қатысушылар тізімі</a></li>
+                  <li><a class="link link--doc" data-winners href="#">Жеңімпаздар</a></li>
+                </ul>
+                <a class="btn" data-cta href="#">Қатысу</a>
+              </div>
+            </article>
+          </div>
+
+          
+          <div class="swiper-slide" data-stage="2">
+            <article class="stage" aria-label="3-кезең: Loto 6/49 лотереясы">
+              <div class="stage__logo"><img src="img/logo-649.png" alt="Loto 6/49 лотереясы"></div>
+              <span class="stage__decor stage__decor--top"></span>
+              <span class="stage__decor stage__decor--bottom"></span>
+              <div class="stage__body">
+                <h3 class="stage__title">Үздік 10-ға кіріп, жүлдені алыңыз!</h3>
+                <p><b>6–22 желтоқсан аралығында</b> <b>Loto 6/49</b> лотереясының билеттерін онлайн немесе сату нүктелерінен сатып алып, әрбір <b>100&nbsp;₸</b> сатып алу үшін ұпай жинаңыз.<br>Ұпай неғұрлым көп болса, рейтингтегі орныңыз соғұрлым жоғары болады.</p>
+                <p class="stage__note"><b>Сату нүктесінде билет сатып алғанда сатушы-кеңесшіге телефон нөміріңізді міндетті түрде айтыңыз.</b></p>
+                <p class="stage__fund">Жүлде қоры: <span>11&nbsp;600&nbsp;000&nbsp;₸</span></p>
+                <ul class="stage__links">
+                  <li><a class="link link--doc" data-list href="#">Қатысушылар тізімі</a></li>
+                  <li><a class="link link--doc" data-winners href="#">Жеңімпаздар</a></li>
+                </ul>
+                <a class="btn" data-cta href="#">Қатысу</a>
+              </div>
+            </article>
+          </div>
+
+          
+          <div class="swiper-slide" data-stage="3">
+            <article class="stage" aria-label="4-кезең: 4/20 лотереясы">
+              <div class="stage__logo"><img src="img/logo-420.png" alt="4/20 лотереясы"></div>
+              <span class="stage__decor stage__decor--top"></span>
+              <span class="stage__decor stage__decor--bottom"></span>
+              <div class="stage__body">
+                <h3 class="stage__title">Үздік 10-ға кіріп, жүлдені алыңыз!</h3>
+                <p><b>23 желтоқсан – 8 қаңтар аралығында</b> <b>4/20</b> лотереясының билеттерін онлайн немесе сату нүктелерінен сатып алып, әрбір <b>100&nbsp;₸</b> сатып алу үшін ұпай жинаңыз.<br>Ұпай неғұрлым көп болса, рейтингтегі орныңыз соғұрлым жоғары болады.</p>
+                <p class="stage__note"><b>Сату нүктесінде билет сатып алғанда сатушы-кеңесшіге телефон нөміріңізді міндетті түрде айтыңыз.</b></p>
+                <p class="stage__fund">Жүлде қоры: <span>11&nbsp;600&nbsp;000&nbsp;₸</span></p>
+                <ul class="stage__links">
+                  <li><a class="link link--doc" data-list href="#">Қатысушылар тізімі</a></li>
+                  <li><a class="link link--doc" data-winners href="#">Жеңімпаздар</a></li>
+                </ul>
+                <a class="btn" data-cta href="#">Қатысу</a>  
+              </div>
+            </article>
+          </div>
+
+        </div>
+      </div>
+      <button class="stages__nav stages__nav--prev" type="button" aria-label="Алдыңғы кезең">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5m6-6-6 6 6 6"/></svg>
+      </button>
+      <button class="stages__nav stages__nav--next" type="button" aria-label="Келесі кезең">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14m-6-6 6 6-6 6"/></svg>
+      </button>
+      <div class="stages__dots" data-bullet="{{index}}-кезең"></div>
+    </div>
+  </section>
+
+  
+  <section class="block" data-rating hidden>
+    <h2 class="section-title">Рейтинг</h2>
+    <div class="rating" id="rating-list" aria-live="polite"
+         data-empty="Рейтинг алғашқы сатып алулардан кейін пайда болады."
+         data-error="Рейтингті жүктеу мүмкін болмады. Кейінірек қайталап көріңіз."></div>
+    <div class="block__footer">
+      <a class="link link--download link--caps" data-rating-download href="#">Толық тізімді жүктеу</a>
+      <p class="note">Рейтинг күніне 3 рет жаңартылады.<br>Рейтингтің 1 ұпайы = 100 теңге сатып алу</p>
+    </div>
+  </section>
+
+  <template id="rating-item">
+    <div class="card rating-item">
+      <div class="rating-item__place" data-f="position"></div>
+      <div class="rating-item__grid">
+        <span class="rating-item__label">Player ID</span>
+        <span class="rating-item__label">Телефон</span>
+        <span class="rating-item__label">Ұпай</span>
+        <span class="rating-item__value" data-f="id"></span>
+        <span class="rating-item__value" data-f="maskedPhone"></span>
+        <span class="rating-item__value" data-f="totalAmount"></span>
+      </div>
+    </div>
+  </template>
+
+  
+  <section class="block" data-check hidden>
+    <h2 class="section-title">Анықтау</h2>
+    <div class="card check">
+      <h3>Рейтингтегі орныңызды қалай білуге болады?</h3>
+      <p>Телефон нөміріңізді енгізіп, Player ID-іңізді, рейтингтегі орныңызды және жинаған ұпайыңызды біліңіз.</p>
+
+      <form class="check__form" id="check-form" novalidate>
+        <label class="check__field">
+          <span class="visually-hidden">Телефон нөмірі</span>
+          <span class="check__prefix">+7</span>
+          <input class="check__input" id="check-phone" type="tel" inputmode="numeric" autocomplete="tel-national" placeholder="777 777 77 77">
+        </label>
+        <button class="btn" type="submit" disabled>Анықтау</button>
+      </form>
+
+      <ul class="check__result" data-check-result hidden>
+        <li>Сіздің Player ID: <b data-r="id"></b></li>
+        <li>Рейтингтегі орын: <b data-r="position"></b></li>
+        <li>Ұпай саны: <b data-r="totalAmount"></b></li>
+      </ul>
+      <p class="check__msg" data-check-msg aria-live="polite"
+         data-soon="Бұл кезең әлі басталған жоқ."
+         data-checking="Тексерілуде…"
+         data-not-found="Мұндай нөмірі бар пайдаланушы кезең рейтингінде табылмады."
+         data-fail="Деректерді алу мүмкін болмады. Кейінірек қайталап көріңіз."></p>
+    </div>
+  </section>
+
+  
+  <section class="block">
+    <h2 class="section-title">Жүлделер</h2>
+    
+
+    
+    <div class="prizes" data-stage="0" hidden>
+      <p class="prizes__lead">Жүлде қоры <b>5&nbsp;900&nbsp;000&nbsp;₸</b><br>ТОП&nbsp;10 қатысушы<br>арасында бөлінеді</p>
+      <ol class="prizes__list">
+        <li><span>1 орын</span><b>2&nbsp;000&nbsp;000&nbsp;₸</b></li>
+        <li><span>2 орын</span><b>1&nbsp;500&nbsp;000&nbsp;₸</b></li>
+        <li><span>3 орын</span><b>650&nbsp;000&nbsp;₸</b></li>
+        <li><span>4 орын</span><b>400&nbsp;000&nbsp;₸</b></li>
+        <li><span>5 орын</span><b>350&nbsp;000&nbsp;₸</b></li>
+        <li><span>6 орын</span><b>300&nbsp;000&nbsp;₸</b></li>
+        <li><span>7 орын</span><b>250&nbsp;000&nbsp;₸</b></li>
+        <li><span>8 орын</span><b>200&nbsp;000&nbsp;₸</b></li>
+        <li><span>9 орын</span><b>150&nbsp;000&nbsp;₸</b></li>
+        <li><span>10 орын</span><b>100&nbsp;000&nbsp;₸</b></li>
+      </ol>
+      <a class="btn" data-cta href="#">Қатысу</a>
+    </div>
+
+    
+    <div class="prizes" data-stage="1" hidden>
+      <p class="prizes__lead">Жүлде қоры <b>9&nbsp;500&nbsp;000&nbsp;₸</b><br>ТОП&nbsp;10 қатысушы<br>арасында бөлінеді</p>
+      <ol class="prizes__list">
+        <li><span>1 орын</span><b>4&nbsp;000&nbsp;000&nbsp;₸</b></li>
+        <li><span>2 орын</span><b>2&nbsp;000&nbsp;000&nbsp;₸</b></li>
+        <li><span>3 орын</span><b>1&nbsp;000&nbsp;000&nbsp;₸</b></li>
+        <li><span>4 орын</span><b>550&nbsp;000&nbsp;₸</b></li>
+        <li><span>5 орын</span><b>450&nbsp;000&nbsp;₸</b></li>
+        <li><span>6 орын</span><b>400&nbsp;000&nbsp;₸</b></li>
+        <li><span>7 орын</span><b>350&nbsp;000&nbsp;₸</b></li>
+        <li><span>8 орын</span><b>300&nbsp;000&nbsp;₸</b></li>
+        <li><span>9 орын</span><b>250&nbsp;000&nbsp;₸</b></li>
+        <li><span>10 орын</span><b>200&nbsp;000&nbsp;₸</b></li>
+      </ol>
+      <a class="btn" data-cta href="#">Қатысу</a>
+    </div>
+
+    
+    <div class="prizes" data-stage="2" hidden>
+      <p class="prizes__lead">Жүлде қоры <b>11&nbsp;600&nbsp;000&nbsp;₸</b><br>ТОП&nbsp;10 қатысушы<br>арасында бөлінеді</p>
+      <ol class="prizes__list">
+        <li><span>1 орын</span><b>5&nbsp;000&nbsp;000&nbsp;₸</b></li>
+        <li><span>2 орын</span><b>2&nbsp;500&nbsp;000&nbsp;₸</b></li>
+        <li><span>3 орын</span><b>1&nbsp;300&nbsp;000&nbsp;₸</b></li>
+        <li><span>4 орын</span><b>550&nbsp;000&nbsp;₸</b></li>
+        <li><span>5 орын</span><b>500&nbsp;000&nbsp;₸</b></li>
+        <li><span>6 орын</span><b>450&nbsp;000&nbsp;₸</b></li>
+        <li><span>7 орын</span><b>400&nbsp;000&nbsp;₸</b></li>
+        <li><span>8 орын</span><b>350&nbsp;000&nbsp;₸</b></li>
+        <li><span>9 орын</span><b>300&nbsp;000&nbsp;₸</b></li>
+        <li><span>10 орын</span><b>250&nbsp;000&nbsp;₸</b></li>
+      </ol>
+      <a class="btn" data-cta href="#">Қатысу</a>
+    </div>
+
+    
+    <div class="prizes" data-stage="3" hidden>
+      <p class="prizes__lead">Жүлде қоры <b>11&nbsp;600&nbsp;000&nbsp;₸</b><br>ТОП&nbsp;10 қатысушы<br>арасында бөлінеді</p>
+      <ol class="prizes__list">
+        <li><span>1 орын</span><b>5&nbsp;000&nbsp;000&nbsp;₸</b></li>
+        <li><span>2 орын</span><b>2&nbsp;500&nbsp;000&nbsp;₸</b></li>
+        <li><span>3 орын</span><b>1&nbsp;300&nbsp;000&nbsp;₸</b></li>
+        <li><span>4 орын</span><b>550&nbsp;000&nbsp;₸</b></li>
+        <li><span>5 орын</span><b>500&nbsp;000&nbsp;₸</b></li>
+        <li><span>6 орын</span><b>450&nbsp;000&nbsp;₸</b></li>
+        <li><span>7 орын</span><b>400&nbsp;000&nbsp;₸</b></li>
+        <li><span>8 орын</span><b>350&nbsp;000&nbsp;₸</b></li>
+        <li><span>9 орын</span><b>300&nbsp;000&nbsp;₸</b></li>
+        <li><span>10 орын</span><b>250&nbsp;000&nbsp;₸</b></li>
+      </ol>
+      <a class="btn" data-cta href="#">Қатысу</a>  
+    </div>
+  </section>
+
+  <p class="footnote">
+    «Жаңа жылдық эстафета» науқаны 2026 жылғы 2&nbsp;қарашадан 2027 жылғы 8&nbsp;қаңтарға дейін өткізіледі.<br>
+    Науқанға «777», «5/36», «Loto 6/49» және «4/20» лотереялары қатысады.
+  </p>
+
+  
+  <section class="block faq">
+    <h2 class="section-title">FAQ</h2>
+    <div class="faq__list">
+
+      <div class="faq__item" data-map>
+        <h3 class="faq__q"><button class="faq__btn" type="button" aria-expanded="false">Лотерея билеті қайда сатылады?<span class="faq__icon"></span></button></h3>
+        <div class="faq__panel"><div class="faq__inner"><div class="faq__content">
+          <p>«Сәтті&nbsp;Жұлдыз»&nbsp;АҚ лотерея билеттерін <a href="#">sz.kz</a> сайтынан және картада көрсетілген сауда нүктелерінен сатып алуға болады.</p>
+          <div class="signs">
+            <div class="signs__item">
+              <img src="img/sales-points1.svg" alt="">
+              <div><b>Сауда нүктелерінің тобы</b></div>
+            </div>
+            <div class="signs__item">
+              <img src="img/sales-points2.svg" alt="">
+              <div><b>Флагмандық нүкте</b><small>Лотерея сату және 100&nbsp;000&nbsp;теңгеге дейінгі ұтыстарды төлеу нүктесі.</small></div>
+            </div>
+            <div class="signs__item">
+              <img src="img/sales-points3.svg" alt="">
+              <div><b>Лотерея сату нүктесі</b><small>Лотерея сату және 23&nbsp;592&nbsp;теңгеге дейінгі ұтыстарды төлеу нүктесі.</small></div>
+            </div>
+          </div>
+          <div class="map" id="map"></div>
+        </div></div></div>
+      </div>
+
+      <div class="faq__item">
+        <h3 class="faq__q"><button class="faq__btn" type="button" aria-expanded="false">Науқан туралы<span class="faq__icon"></span></button></h3>
+        <div class="faq__panel"><div class="faq__inner"><div class="faq__content">
+          <h4>«Жаңа жылдық эстафета» науқанының ұйымдастырушысы кім?</h4>
+          <p>«Сәтті Жұлдыз» АҚ. Мекенжайы: Алматы&nbsp;қ., Медеу ауданы, Жібек Жолы көшесі, 50-үй, 2-корпус.</p>
+          <h4>Науқанға кім қатыса алады?</h4>
+          <p><a href="#">sz.kz</a> сайтындағы жеке кабинетінде тіркелген, кәмелеттік жасқа толған тұлғалар
+
+.</p>
+          <h4>Науқанның өту мерзімі қандай?</h4>
+          <p>«Жаңа жылдық эстафета» науқаны 02.11.2026 (10:00) – 08.01.2027 (23:59) аралығында өткізіледі.</p>
+          <h4>Науқанға қалай қатысуға болады?</h4>
+          <p>Науқан шарттарымен танысу.
+Лотерея билеттерін кез-келген сауда нүктесінде Player ID дерекқорына (науқанға қатысушының бірегей идентификаторы) тіркеліңіз немесе sz.kz сайтында (онлайн қатысушылар үшін) тіркеліңіз.</p>
+          <p>Науқанға қатысатын «Сәтті Жұлдыз» АҚ қағаз лотерея билеттерін сатып алмас бұрын сатушы-консультантқа Player ID базасында тіркелген ұялы телефон нөміріңізді хабарлаңыз.</p>
+                   <p>«777» лотереясын 02.11.26 (10:00) – 18.11.26 (23:59) аралығында, «5/36» лотереясын 19.11.26 (10:00) – 05.12.26 (23:59) аралығында, «Loto 6/49» лотереясын 06.12.26 (10:00) – 22.12.26 (23:59) аралығында, «4/20» лотереясын 23.12.26 (10:00) – 08.01.27 (23:59) аралығында сатып алыңыз да, арнайы беттегі рейтингтерді бақылаңыз: <a href="#">https://sz.kz/nr-2</a></p>
+        </div></div></div>
+      </div>
+
+      <div class="faq__item">
+        <h3 class="faq__q"><button class="faq__btn" type="button" aria-expanded="false">Науқан қатысушыларына<span class="faq__icon"></span></button></h3>
+        <div class="faq__panel"><div class="faq__inner"><div class="faq__content">
+          <h4>Рейтинг ұпайлары дегеніміз не?</h4>
+          <p>Рейтинг ұпайлары — науқан кезеңінде «777», «5/36», «Loto 6/49» және «4/20» лотереяларын сатып алғаны үшін берілетін сыйақы.</p>
+          <h4>Рейтинг дегеніміз не?</h4>
+          <p>«Рейтинг» — нақты уақыт режимінде күніне 3 рет өзгеретін науқанға қатысушының сандық көрсеткіші.</p>
+          <h4>Рейтинг қалай саналады?</h4>
+          <p>Рейтингтің 1 ұпайы = 100 теңге.</p>
+        </div></div></div>
+      </div>
+
+      <div class="faq__item">
+        <h3 class="faq__q"><button class="faq__btn" type="button" aria-expanded="false">Науқанның жүлде қоры<span class="faq__icon"></span></button></h3>
+        <div class="faq__panel"><div class="faq__inner"><div class="faq__content">
+          <p>Жалпы науқан жүлде қоры — 38 600 000 теңге.</p>
+          <h4>№1 кезең (777) 2–18 қараша:</h4>
+          <ul>
+            <li>1 орын — 2 000 000 теңге — 1 жүлде</li>
+            <li>2 орын — 1 500 000 теңге — 1 жүлде</li>
+            <li>3 орын — 650 000 теңге — 1 жүлде</li>
+            <li>4 орын — 400 000 теңге — 1 жүлде</li>
+            <li>5 орын — 350 000 теңге — 1 жүлде</li>
+            <li>6 орын — 300 000 теңге — 1 жүлде</li>
+            <li>7 орын — 250 000 теңге — 1 жүлде</li>
+            <li>8 орын — 200 000 теңге — 1 жүлде</li>
+            <li>9 орын — 150 000 теңге — 1 жүлде</li>
+            <li>10 орын — 100 000 теңге — 1 жүлде</li>
+          </ul>
+          <h4>№2 кезең (5/36) 19 қараша – 5 желтоқсан:</h4>
+          <ul>
+            <li>1 орын — 4 000 000 теңге — 1 жүлде</li>
+            <li>2 орын — 2 000 000 теңге — 1 жүлде</li>
+            <li>3 орын — 1 000 000 теңге — 1 жүлде</li>
+            <li>4 орын — 550 000 теңге — 1 жүлде</li>
+            <li>5 орын — 450 000 теңге — 1 жүлде</li>
+            <li>6 орын — 400 000 теңге — 1 жүлде</li>
+            <li>7 орын — 350 000 теңге — 1 жүлде</li>
+            <li>8 орын — 300 000 теңге — 1 жүлде</li>
+            <li>9 орын — 250 000 теңге — 1 жүлде</li>
+            <li>10 орын — 200 000 теңге — 1 жүлде</li>
+          </ul>
+          <h4>№3 кезең (Loto 6/49) 6–22 желтоқсан:</h4>
+          <ul>
+            <li>1 орын — 5 000 000 теңге — 1 жүлде</li>
+            <li>2 орын — 2 500 000 теңге — 1 жүлде</li>
+            <li>3 орын — 1 300 000 теңге — 1 жүлде</li>
+            <li>4 орын — 550 000 теңге — 1 жүлде</li>
+            <li>5 орын — 500 000 теңге — 1 жүлде</li>
+            <li>6 орын — 450 000 теңге — 1 жүлде</li>
+            <li>7 орын — 400 000 теңге — 1 жүлде</li>
+            <li>8 орын — 350 000 теңге — 1 жүлде</li>
+            <li>9 орын — 300 000 теңге — 1 жүлде</li>
+            <li>10 орын — 250 000 теңге — 1 жүлде</li>
+          </ul>
+          <h4>№4 кезең (4/20) 23 желтоқсан – 8 қаңтар:</h4>
+          <ul>
+            <li>1 орын — 5 000 000 теңге — 1 жүлде</li>
+            <li>2 орын — 2 500 000 теңге — 1 жүлде</li>
+            <li>3 орын — 1 300 000 теңге — 1 жүлде</li>
+            <li>4 орын — 550 000 теңге — 1 жүлде</li>
+            <li>5 орын — 500 000 теңге — 1 жүлде</li>
+            <li>6 орын — 450 000 теңге — 1 жүлде</li>
+            <li>7 орын — 400 000 теңге — 1 жүлде</li>
+            <li>8 орын — 350 000 теңге — 1 жүлде</li>
+            <li>9 орын — 300 000 теңге — 1 жүлде</li>
+            <li>10 орын — 250 000 теңге — 1 жүлде</li>
+          </ul>
+        </div></div></div>
+      </div>
+
+      <div class="faq__item">
+        <h3 class="faq__q"><button class="faq__btn" type="button" aria-expanded="false">Науқан жеңімпаздар<span class="faq__icon"></span></button></h3>
+        <div class="faq__panel"><div class="faq__inner"><div class="faq__content">
+          <h4>Науқан жеңімпаздары қалай анықталады?</h4>
+          <p>Жеңімпаздар науқан аяқталғаннан кейін науқанның барлық шарттарын орындаған барлық қатысушылардың рейтингтік ұпайларын санау арқылы анықталады.</p>
+          <h4>Жеңімпаз қатысушылардың тізімін қайдан және қашан көруге болады?</h4>
+          
+          <p>Науқан нәтижелері 2026 жылдың 8 қаңтарға дейін <a href="#">sz.kz/nr-2</a>парақшасында жеңімпаздың жасырылған телефон нөмірі көрсетілген жеңімпаздар тізімі түрінде (мысалы: 7 700 0* *000) соңғы берілген ұпайдың күні мен уақытын көрсететін рейтингтік позициясы түрінде орналастырылады.</p>
+          <p>Рейтинг ұпайларын және рейтингтегі қорытынды позицияны есептеу бойынша науқанға қатысушылардан шағымдар мен ескертулер науқанға қатысушының байланыс орталығына <a href="tel:+70000000000">0&nbsp;000&nbsp;000&nbsp;00&nbsp;00</a> телефоны арқылы 2026 жылғы 27 қарашаға кешіктірмей науқанның ресми қорытындылары жарияланғанға дейін қабылданады.</p>
+        </div></div></div>
+      </div>
+
+      <div class="faq__item">
+        <h3 class="faq__q"><button class="faq__btn" type="button" aria-expanded="false">Жеңімпаздарды марапаттау туралы<span class="faq__icon"></span></button></h3>
+        <div class="faq__panel"><div class="faq__inner"><div class="faq__content">
+          
+          <p>Жеңімпаздар өз жүлделерін 2025 жылдың 5 қаңтарына дейінгі мерзімде ұйымдастырушының кеңсесінде рәсімдеп, ала алады. Көрсетілген күннен кейін ұтыс талап етілмеген болып саналады және жеңімпазға берілмейді.
+Ұтысты рәсімдеу үшін жеңімпаз мына құжаттарды ұсынуы керек:</p>
+          <ul>
+            <li>жеке куәлік;</li>
+            <li>Жеңімпаз Player ID тіркеу кезінде көрсетілген ұялы нөміріне келген растау SMS коды;</li>
+            <li>Банк шотының барын растау арқылы – IBAN.</li>
+          </ul>
+          <h4>Алынған ақшалай сыйлық үшін салық төлеу керек пе?</h4>
+          <p>ҚР Салық заңнамасына сәйкес АЕК мөлшерінің 6 еселенген мөлшерінен асатын ұтыстарға төлем көзінен жеке табыс салығы салынады. Табыс салығын төлеу ұтысты алған кезде ҚР қолданыстағы Салық кодексіне сәйкес лотереяға қатысушының ұтыс сомасынан салық сомасын ұстап қалу түрінде жүргізіледі.
+Жеңімпаз ақшалай ұтысты ЖТС мөлшерінде ұсталынғаннан кейін алады:</p>
+          <ul>
+            <li>Қазақстан Республикасының резиденттері үшін — 10%;</li>
+            <li>Қазақстан Республикасының резиденті емес тұлғалар үшін — 20%.</li>
+          </ul>
+        </div></div></div>
+      </div>
+
+    </div>
+  </section>
+
+  <div class="finale" aria-hidden="true"></div>
+</main>
+</body>
+</html>
